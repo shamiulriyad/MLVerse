@@ -34,7 +34,7 @@ combining video lessons, practical implementations, notes, and learning resource
   [MkDocs](https://www.mkdocs.org/) and
   [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), with a
   custom-designed homepage.
-- **Light and dark mode**: follows your system preference, with a manual toggle.
+- **Light and dark mode**: a light-first design, with an optional dark mode toggle.
 - **Full-text search** across all documentation pages.
 - **Rich authoring**: admonitions, content tabs, syntax-highlighted code with copy
   buttons, math (MathJax), and Mermaid diagrams.

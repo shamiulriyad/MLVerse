@@ -19,14 +19,14 @@ one place.
 
 ## Modules
 
-| Module             | Topic           | Video | Notes | Code | Status                                          |
-| ------------------ | --------------- | :---: | :---: | :--: | ----------------------------------------------- |
-| Learning Module 01 | To be announced |   –   |   –   |  –   | <span class="mv-status-pill">Coming soon</span> |
-| Learning Module 02 | To be announced |   –   |   –   |  –   | <span class="mv-status-pill">Coming soon</span> |
-| Learning Module 03 | To be announced |   –   |   –   |  –   | <span class="mv-status-pill">Coming soon</span> |
-| Learning Module 04 | To be announced |   –   |   –   |  –   | <span class="mv-status-pill">Coming soon</span> |
-| Learning Module 05 | To be announced |   –   |   –   |  –   | <span class="mv-status-pill">Coming soon</span> |
-| Learning Module 06 | To be announced |   –   |   –   |  –   | <span class="mv-status-pill">Coming soon</span> |
+| Module             | Topic           | Video | Notes | Code | Status      |
+| ------------------ | --------------- | :---: | :---: | :--: | ----------- |
+| Learning Module 01 | To be announced |   –   |   –   |  –   | Coming soon |
+| Learning Module 02 | To be announced |   –   |   –   |  –   | Coming soon |
+| Learning Module 03 | To be announced |   –   |   –   |  –   | Coming soon |
+| Learning Module 04 | To be announced |   –   |   –   |  –   | Coming soon |
+| Learning Module 05 | To be announced |   –   |   –   |  –   | Coming soon |
+| Learning Module 06 | To be announced |   –   |   –   |  –   | Coming soon |
 
 ## How a module is structured
 

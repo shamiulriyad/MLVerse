@@ -3,7 +3,7 @@ title: Deep Learning
 description: Neural networks and modern deep learning concepts and implementations.
 ---
 
-# Deep Learning <span class="mv-status-pill">Coming soon</span>
+# Deep Learning
 
 <div class="mv-page-intro" markdown>
 Neural networks and modern deep learning concepts and implementations.

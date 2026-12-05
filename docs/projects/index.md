@@ -3,7 +3,7 @@ title: Practical Projects
 description: End-to-end, hands-on projects that bring concepts together into working applications.
 ---
 
-# Practical Projects <span class="mv-status-pill">Coming soon</span>
+# Practical Projects
 
 <div class="mv-page-intro" markdown>
 End-to-end, hands-on projects that bring concepts together into working applications.

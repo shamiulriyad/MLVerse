@@ -1,0 +1,98 @@
+{#-
+  MLVerse footer.
+  Based on Material for MkDocs' partials/footer.html (9.8.x): keeps the
+  previous/next page navigation and adds the MLVerse link columns.
+-#}
+<footer class="md-footer">
+  {% if "navigation.footer" in features %}
+    {% if page.previous_page or page.next_page %}
+      {% if page.meta and page.meta.hide %}
+        {% set hidden = "hidden" if "footer" in page.meta.hide %}
+      {% endif %}
+      <nav class="md-footer__inner md-grid" aria-label="{{ lang.t('footer') }}" {{ hidden }}>
+        {% if page.previous_page %}
+          {% set direction = lang.t("footer.previous") %}
+          <a href="{{ page.previous_page.url | url }}" class="md-footer__link md-footer__link--prev" aria-label="{{ direction }}: {{ page.previous_page.title | e }}">
+            <div class="md-footer__button md-icon">
+              {% set icon = config.theme.icon.previous or "material/arrow-left" %}
+              {% include ".icons/" ~ icon ~ ".svg" %}
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">{{ direction }}</span>
+              <div class="md-ellipsis">{{ page.previous_page.title }}</div>
+            </div>
+          </a>
+        {% endif %}
+        {% if page.next_page %}
+          {% set direction = lang.t("footer.next") %}
+          <a href="{{ page.next_page.url | url }}" class="md-footer__link md-footer__link--next" aria-label="{{ direction }}: {{ page.next_page.title | e }}">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">{{ direction }}</span>
+              <div class="md-ellipsis">{{ page.next_page.title }}</div>
+            </div>
+            <div class="md-footer__button md-icon">
+              {% set icon = config.theme.icon.next or "material/arrow-right" %}
+              {% include ".icons/" ~ icon ~ ".svg" %}
+            </div>
+          </a>
+        {% endif %}
+      </nav>
+    {% endif %}
+  {% endif %}
+
+  <div class="mv-footer">
+    <div class="mv-footer__inner md-grid">
+      <div class="mv-footer__brand">
+        <a href="{{ nav.homepage.url | url }}" class="mv-footer__logo">
+          <img src="{{ config.theme.logo | url }}" alt="" width="32" height="32">
+          <span>{{ config.site_name }}</span>
+        </a>
+        <p class="mv-footer__tagline">Explore. Learn. Implement.</p>
+        <p class="mv-footer__text">
+          An open-source learning ecosystem for Artificial Intelligence and Machine Learning.
+        </p>
+      </div>
+
+      <nav class="mv-footer__col" aria-label="Learn">
+        <h2 class="mv-footer__heading">Learn</h2>
+        <ul>
+          <li><a href="{{ 'getting-started/' | url }}">Getting Started</a></li>
+          <li><a href="{{ 'roadmap/' | url }}">Learning Roadmap</a></li>
+          <li><a href="{{ 'resources/' | url }}">Resources</a></li>
+        </ul>
+      </nav>
+
+      <nav class="mv-footer__col" aria-label="Documentation">
+        <h2 class="mv-footer__heading">Documentation</h2>
+        <ul>
+          <li><a href="{{ 'python/' | url }}">Python</a></li>
+          <li><a href="{{ 'foundations/' | url }}">Mathematical Foundations</a></li>
+          <li><a href="{{ 'machine-learning/' | url }}">Machine Learning</a></li>
+          <li><a href="{{ 'deep-learning/' | url }}">Deep Learning</a></li>
+          <li><a href="{{ 'projects/' | url }}">Practical Projects</a></li>
+        </ul>
+      </nav>
+
+      <nav class="mv-footer__col" aria-label="Community">
+        <h2 class="mv-footer__heading">Community</h2>
+        <ul>
+          <li><a href="{{ config.repo_url }}" target="_blank" rel="noopener">GitHub repository</a></li>
+          {% if config.extra.youtube_url %}
+            <li><a href="{{ config.extra.youtube_url }}" target="_blank" rel="noopener">YouTube channel</a></li>
+          {% endif %}
+          <li><a href="{{ 'contribute/' | url }}">Contribute</a></li>
+          <li><a href="{{ config.repo_url }}/issues" target="_blank" rel="noopener">Report an issue</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      {% include "partials/copyright.html" %}
+      {% if config.extra.social %}
+        {% include "partials/social.html" %}
+      {% endif %}
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,18 @@
+{#-
+  MLVerse — base template extension.
+  Loads Inter and JetBrains Mono as variable fonts (full weight range used by
+  the design). Theme font loading is disabled in mkdocs.yml (`font: false`).
+-#}
+{% extends "base.html" %}
+
+{% block fonts %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..800;1,14..32,300..800&family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&display=swap">
+  <style>
+    :root {
+      --md-text-font: "Inter";
+      --md-code-font: "JetBrains Mono";
+    }
+  </style>
+{% endblock %}

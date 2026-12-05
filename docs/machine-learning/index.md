@@ -3,7 +3,7 @@ title: Machine Learning
 description: Core machine learning concepts, explanations, and practical implementations.
 ---
 
-# Machine Learning <span class="mv-status-pill">Coming soon</span>
+# Machine Learning
 
 <div class="mv-page-intro" markdown>
 Core machine learning concepts, explanations, and practical implementations.

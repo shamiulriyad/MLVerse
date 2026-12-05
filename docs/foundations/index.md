@@ -3,7 +3,7 @@ title: Mathematical Foundations
 description: The mathematical foundations that support Artificial Intelligence and Machine Learning.
 ---
 
-# Mathematical Foundations <span class="mv-status-pill">Coming soon</span>
+# Mathematical Foundations
 
 <div class="mv-page-intro" markdown>
 The mathematical foundations that support Artificial Intelligence and Machine Learning.

@@ -29,30 +29,21 @@ theme:
   font: false
   icon:
     repo: fontawesome/brands/github
+  # Light mode is the default (first entry). Readers can switch to dark mode;
+  # their choice is remembered. Colours are refined in assets/stylesheets/extra.css.
   palette:
-    # Follow the operating system preference
-    - media: "(prefers-color-scheme)"
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/brightness-auto
-        name: Switch to light mode
-    # Light mode
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/weather-sunny
-        name: Switch to dark mode
-    # Dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: custom
+    - scheme: default
+      primary: white
       accent: custom
       toggle:
         icon: material/weather-night
-        name: Switch to system preference
+        name: Switch to dark mode
+    - scheme: slate
+      primary: black
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
   features:
     - navigation.tabs
     - navigation.tabs.sticky

@@ -3,7 +3,7 @@ title: Python
 description: Python resources for AI and ML: programming tools, libraries, and environment setup.
 ---
 
-# Python <span class="mv-status-pill">Coming soon</span>
+# Python
 
 <div class="mv-page-intro" markdown>
 Python resources for AI and ML: programming tools, libraries, and environment setup.

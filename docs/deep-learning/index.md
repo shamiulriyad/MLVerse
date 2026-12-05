@@ -1,6 +1,6 @@
 ---
 title: Deep Learning
-description: Neural networks and modern deep learning concepts and implementations.
+description: "Neural networks and modern deep learning concepts and implementations."
 ---
 
 # Deep Learning
@@ -25,6 +25,43 @@ When material is published, pages in this section will bring together:
 ## Pages in this section
 
 _No pages have been published in this section yet._
+
+## While you wait
+
+<div class="grid cards" markdown>
+
+-   :material-map-outline: __[Learning Roadmap](../roadmap.md)__
+
+    ---
+
+    See how MLVerse is organised into learning modules.
+
+-   :material-compass-outline: __[Getting Started](../getting-started.md)__
+
+    ---
+
+    Learn how the platform works and where everything lives.
+
+-   :material-youtube: __[YouTube channel](https://www.youtube.com/@shamiulriyaddev)__
+
+    ---
+
+    Subscribe to hear about new video lessons.
+
+-   :material-github: __[GitHub repository](https://github.com/shamiulriyad/MLVerse)__
+
+    ---
+
+    Star or watch the repository to follow updates.
+
+</div>
+
+## Other sections
+
+- [Python](../python/index.md)
+- [Mathematical Foundations](../foundations/index.md)
+- [Machine Learning](../machine-learning/index.md)
+- [Practical Projects](../projects/index.md)
 
 <!--
   Authoring tip: add new pages to this folder (for example `docs/deep-learning/my-topic.md`)

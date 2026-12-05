@@ -106,6 +106,45 @@
     </section>
 
     {# ---------------------------------------------------------------- #}
+    {# Video lessons (YouTube)                                          #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-section mv-section--bordered" aria-labelledby="mv-video-title">
+      <div class="mv-container mv-video">
+        <div class="mv-video__copy">
+          <h2 id="mv-video-title" class="mv-section__title">Learn by watching</h2>
+          <p class="mv-section__lead">
+            Video lessons are published on the MLVerse YouTube channel. Each lesson
+            links back to its notes and code here, so you can pause, read, and try
+            it yourself.
+          </p>
+          <div class="mv-actions">
+            <a href="{{ youtube }}?sub_confirmation=1" class="mv-btn mv-btn--primary" target="_blank" rel="noopener">
+              <span class="mv-btn__icon">{% include ".icons/fontawesome/brands/youtube.svg" %}</span>
+              Subscribe on YouTube
+            </a>
+            <a href="{{ youtube }}" class="mv-btn mv-btn--secondary" target="_blank" rel="noopener">
+              Visit the channel
+            </a>
+          </div>
+        </div>
+
+        <a class="mv-player" href="{{ youtube }}" target="_blank" rel="noopener" aria-label="Open the MLVerse YouTube channel">
+          <span class="mv-player__screen">
+            <span class="mv-player__play" aria-hidden="true">{% include ".icons/material/play.svg" %}</span>
+            <span class="mv-player__note">Lessons are published progressively</span>
+          </span>
+          <span class="mv-player__bar">
+            <span class="mv-player__channel">
+              <img src="{{ config.theme.logo | url }}" alt="" width="20" height="20">
+              MLVerse on YouTube
+            </span>
+            <span class="mv-player__handle">{{ youtube.split('/')[-1] }}</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
     {# Learning roadmap (neutral placeholders only)                     #}
     {# ---------------------------------------------------------------- #}
     <section class="mv-section mv-section--bordered" aria-labelledby="mv-roadmap-title">
@@ -173,6 +212,64 @@
     </section>
 
     {# ---------------------------------------------------------------- #}
+    {# FAQ (native <details>, no JavaScript)                            #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-section mv-section--bordered" aria-labelledby="mv-faq-title">
+      <div class="mv-container mv-split">
+        <header class="mv-section__header mv-split__aside">
+          <h2 id="mv-faq-title" class="mv-section__title">Frequently asked questions</h2>
+          <p class="mv-section__lead">
+            Something else on your mind? Ask in the repository's issues.
+          </p>
+          <a href="{{ repo }}/issues" class="mv-textlink" target="_blank" rel="noopener">
+            Open an issue <span aria-hidden="true">&rarr;</span>
+          </a>
+        </header>
+
+        <div class="mv-faq">
+          <details class="mv-faq__item">
+            <summary>Is MLVerse free?</summary>
+            <p>
+              Yes. Everything on MLVerse is free to use, and the project is open
+              source under the MIT License.
+            </p>
+          </details>
+          <details class="mv-faq__item">
+            <summary>Who is MLVerse for?</summary>
+            <p>
+              Anyone who wants to learn Artificial Intelligence and Machine Learning,
+              from understanding the concepts to implementing them in code.
+            </p>
+          </details>
+          <details class="mv-faq__item">
+            <summary>What do I need to get started?</summary>
+            <p>
+              A web browser is enough to read the notes and watch the lessons. To run
+              the code and notebooks yourself, you will need Python installed on your
+              computer. See <a href="{{ 'getting-started/' | url }}">Getting Started</a>.
+            </p>
+          </details>
+          <details class="mv-faq__item">
+            <summary>How often is new content added?</summary>
+            <p>
+              Content is published progressively, module by module. Watch the
+              <a href="{{ repo }}" target="_blank" rel="noopener">GitHub repository</a> or
+              subscribe on <a href="{{ youtube }}" target="_blank" rel="noopener">YouTube</a>
+              to hear about new lessons.
+            </p>
+          </details>
+          <details class="mv-faq__item">
+            <summary>Can I contribute?</summary>
+            <p>
+              Yes. Fixes and improvements to the website and documentation are welcome.
+              Read the <a href="{{ 'contribute/' | url }}">contribution guide</a> to get started.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
     {# Open source                                                      #}
     {# ---------------------------------------------------------------- #}
     <section class="mv-section mv-section--muted" aria-labelledby="mv-oss-title">
@@ -195,12 +292,32 @@
           </div>
         </div>
 
-        <div class="mv-code" aria-label="Run MLVerse locally">
-          <p class="mv-code__label">Run the website locally</p>
-<pre class="mv-code__body"><code>git clone {{ repo }}.git
-cd {{ config.repo_name.split('/')[-1] }}
-pip install -r requirements.txt
-mkdocs serve</code></pre>
+        <div class="mv-code">
+          <p class="mv-code__label">
+            {% include ".icons/material/source-repository.svg" %}
+            {{ config.repo_name }}
+          </p>
+          <ul class="mv-tree" aria-label="Repository folders">
+            {% set folders = [
+              ("docs/", "Website pages and notes", repo ~ "/tree/main/docs"),
+              ("notebooks/", "Jupyter notebooks", repo ~ "/tree/main/notebooks"),
+              ("code/", "Python source code", repo ~ "/tree/main/code"),
+              ("notes/", "Supplementary notes", repo ~ "/tree/main/notes"),
+              ("resources/", "Reference material", repo ~ "/tree/main/resources"),
+            ] %}
+            {% for name, text, href in folders %}
+              <li>
+                <a href="{{ href }}" target="_blank" rel="noopener" class="mv-tree__row">
+                  <span class="mv-tree__icon" aria-hidden="true">{% include ".icons/material/folder-outline.svg" %}</span>
+                  <span class="mv-tree__name">{{ name }}</span>
+                  <span class="mv-tree__text">{{ text }}</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+          <a class="mv-code__foot" href="{{ 'getting-started/' | url }}#run-the-website-locally">
+            Run the website locally <span aria-hidden="true">&rarr;</span>
+          </a>
         </div>
       </div>
     </section>

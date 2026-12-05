@@ -1,0 +1,5 @@
+# Documentation website dependencies.
+# mkdocs-material installs MkDocs, PyMdown Extensions, and Pygments.
+# The version is pinned because overrides/partials/footer.html is based on
+# this release's footer template. Re-test the site when upgrading.
+mkdocs-material==9.8.2

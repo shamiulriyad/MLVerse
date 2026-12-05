@@ -1,0 +1,57 @@
+# Build and deploy the MLVerse documentation website to GitHub Pages.
+# Based on the official Material for MkDocs publishing workflow:
+# https://squidfunk.github.io/mkdocs-material/publishing-your-site/
+#
+# - Push to main        -> build (strict) and deploy to the gh-pages branch
+# - Pull request to main -> build (strict) only, no deployment
+# - Manual run          -> Actions tab > "Deploy documentation" > Run workflow
+
+name: Deploy documentation
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  # Never cancel a deployment mid-push; superseded PR builds can be cancelled.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Configure Git credentials
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build site (strict)
+        run: mkdocs build --strict
+
+      - name: Deploy to GitHub Pages
+        if: github.event_name != 'pull_request'
+        run: mkdocs gh-deploy --force --strict

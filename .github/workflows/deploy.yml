@@ -56,4 +56,6 @@ jobs:
 
       - name: Deploy to GitHub Pages
         if: github.event_name != 'pull_request'
-        run: mkdocs gh-deploy --force --strict
+        # --no-history: gh-pages always holds a single commit by the account above,
+        # so no earlier deploy (or bot) commits remain in its history.
+        run: mkdocs gh-deploy --force --strict --no-history

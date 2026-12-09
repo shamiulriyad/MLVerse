@@ -9,24 +9,27 @@ description: "Core machine learning concepts, explanations, and practical implem
 Core machine learning concepts, explanations, and practical implementations.
 </div>
 
-<div class="mv-empty" markdown>
+## Start here
 
-![](../assets/images/empty-page.svg){ .mv-empty__art .mv-art width="160" height="200" }
+<div class="grid cards" markdown>
 
-<div class="mv-empty__body" markdown>
+-   :material-chart-scatter-plot: __[K-Means Clustering](k-means-clustering.md)__
 
-**This section is being prepared**{ .mv-empty__title }
+    ---
 
-Learning material for **Machine Learning** will be published here progressively.
-Check the [Learning Roadmap](../roadmap.md) for what is planned, or follow the
-[GitHub repository](https://github.com/shamiulriyad/MLVerse) for updates.
+    Theory and intuition: clusters, centroids, Euclidean distance, the
+    algorithm step by step, WCSS, and a complete example worked by hand.
+
+    **Module 01** · Notes live · Video coming soon
 
 </div>
-</div>
+
+More topics are added progressively. See the [Learning Roadmap](../roadmap.md)
+for what is published so far.
 
 ## What you will find here
 
-When material is published, pages in this section will bring together:
+Pages in this section bring together:
 
 - :material-notebook-outline: **Notes**: written explanations on this website.
 - :material-play-circle-outline: **Video**: the related lesson on the [YouTube channel](https://www.youtube.com/@shamiulriyaddev).
@@ -34,9 +37,9 @@ When material is published, pages in this section will bring together:
 
 ## Pages in this section
 
-_No pages have been published in this section yet._
+- [K-Means Clustering: Theory and Intuition](k-means-clustering.md): clusters, centroids, the algorithm step by step, WCSS and a fully worked example.
 
-## While you wait
+## Keep learning
 
 <div class="grid cards" markdown>
 

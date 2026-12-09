@@ -25,8 +25,16 @@ combining video lessons, practical implementations, notes, and learning resource
 - **Code and notebooks** in this repository
 - **Notes and documentation** on the [MLVerse website](https://shamiulriyad.github.io/MLVerse/)
 
-> **Status: foundation phase.** The website, repository structure, and deployment
-> pipeline are in place. Learning content will be added progressively.
+> **Status: publishing lessons.** The website, repository structure, and deployment
+> pipeline are in place. The first lesson,
+> [K-Means Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/),
+> is live; more content is added progressively.
+
+## Published lessons
+
+| Module | Topic | Notes | Video | Code |
+| ------ | ----- | ----- | ----- | ---- |
+| 01 | K-Means Clustering: Theory and Intuition | [Website](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) · [Quick reference](notes/machine-learning/k-means-clustering.md) | Coming soon | – |
 
 ## Features
 
@@ -63,7 +71,9 @@ MLVerse/
 │   ├── resources.md
 │   ├── python/index.md
 │   ├── foundations/index.md
-│   ├── machine-learning/index.md
+│   ├── machine-learning/
+│   │   ├── index.md
+│   │   └── k-means-clustering.md
 │   ├── deep-learning/index.md
 │   ├── projects/index.md
 │   └── assets/
@@ -79,7 +89,7 @@ MLVerse/
 │   └── partials/footer.html    # Site footer and colophon
 ├── notebooks/                  # Jupyter notebooks
 ├── code/                       # Python source code and scripts
-├── notes/                      # Supplementary learning notes
+├── notes/                      # Supplementary learning notes (quick references)
 ├── resources/                  # Reference material and supporting files
 ├── mkdocs.yml                  # Website configuration
 ├── requirements.txt            # Python dependencies for the website

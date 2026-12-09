@@ -65,4 +65,5 @@ category to see the material published for it.
 </div>
 
 !!! note "Content is added progressively"
-    Categories are in place and will be filled as material is published.
+    Categories are filled as material is published. Latest:
+    [K-Means Clustering](machine-learning/k-means-clustering.md) in Machine Learning.

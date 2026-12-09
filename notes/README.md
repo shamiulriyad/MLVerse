@@ -3,7 +3,13 @@
 This folder holds **supplementary learning notes**: drafts, summaries, and
 working notes that support the lessons.
 
-> Content is added progressively. No notes have been published yet.
+> Content is added progressively.
+
+## Published notes
+
+| Note | Section | Full lesson |
+| ---- | ------- | ----------- |
+| [K-Means Clustering: quick reference](machine-learning/k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) |
 
 ## Notes here vs. the website
 

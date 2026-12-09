@@ -71,7 +71,9 @@ nav:
       - Getting Started: getting-started.md
       - Python: python/index.md
       - Mathematical Foundations: foundations/index.md
-      - Machine Learning: machine-learning/index.md
+      - Machine Learning:
+          - machine-learning/index.md
+          - K-Means Clustering: machine-learning/k-means-clustering.md
       - Deep Learning: deep-learning/index.md
       - Practical Projects: projects/index.md
   - Resources: resources.md

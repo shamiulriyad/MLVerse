@@ -778,6 +778,31 @@ body {
   padding: 0.4em 0.65em 0.35em;
 }
 
+/* A published module: same stamp, in the accent colour */
+.mv-stamp--live {
+  color: var(--mv-accent-ink);
+  border-color: var(--mv-accent-ink);
+}
+
+/* Published module in the homepage timeline: filled dot, linked title */
+.mv-timeline__item.mv-timeline__item--live::before {
+  background-color: var(--mv-accent-ink);
+  border-color: var(--mv-accent-ink);
+}
+
+.mv-timeline__link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--mv-rule-strong);
+  text-underline-offset: 0.2em;
+  transition: color var(--mv-dur) var(--mv-ease), text-decoration-color var(--mv-dur) var(--mv-ease);
+}
+
+.mv-timeline__link:is(:hover, :focus-visible) {
+  color: var(--mv-accent-ink);
+  text-decoration-color: currentColor;
+}
+
 /* Previous / next links at the end of each page */
 .md-footer__inner:not([hidden]) {
   border-top: 1px solid var(--mv-rule);

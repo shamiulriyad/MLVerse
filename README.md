@@ -70,7 +70,7 @@ MLVerse/
 │       ├── images/             # Original SVG artwork (logo, favicon, hero
 │       │                       # figure, section glyphs, empty-page state)
 │       │                       # and the social preview card (SVG + PNG)
-│       ├── javascripts/        # MathJax configuration
+│       ├── javascripts/        # MathJax configuration, intro-video player
 │       └── stylesheets/        # extra.css: "Lab Notebook" theme layer
 ├── overrides/                  # Material theme template overrides
 │   ├── 404.html                # "Page not found" page

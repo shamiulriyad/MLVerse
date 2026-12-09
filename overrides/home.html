@@ -137,6 +137,32 @@
             </div>
           </div>
 
+          {% set intro = config.extra.intro_video %}
+          {% if intro and intro.id %}
+          {#- Intro video: a link to YouTube that docs/assets/javascripts/video.js
+              upgrades to an in-place player (youtube-nocookie.com) on click.
+              Nothing from YouTube except the thumbnail loads before that. -#}
+          <div class="mv-player mv-player--video">
+            <a class="mv-player__screen" href="https://www.youtube.com/watch?v={{ intro.id }}" target="_blank" rel="noopener"
+               data-mv-video="{{ intro.id }}" data-mv-title="{{ intro.title | e }}"
+               aria-label="Play the MLVerse intro video: {{ intro.title | e }} (YouTube)">
+              <img class="mv-player__thumb" src="https://i.ytimg.com/vi/{{ intro.id }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
+                <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M26 21.5 L44 32 L26 42.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <div class="mv-player__bar mv-player__bar--video">
+              <span class="mv-player__kicker">Intro video</span>
+              <span class="mv-player__title">{{ intro.title }}</span>
+              <a class="mv-player__channel" href="{{ youtube }}" target="_blank" rel="noopener">
+                <img class="mv-art" src="{{ config.theme.logo | url }}" alt="" width="20" height="20">
+                MLVerse on YouTube
+                <span class="mv-player__handle">{{ youtube.split('/')[-1] }}</span>
+              </a>
+            </div>
+          </div>
+          {% else %}
           <a class="mv-player" href="{{ youtube }}" target="_blank" rel="noopener" aria-label="Open the MLVerse YouTube channel">
             <span class="mv-player__screen">
               <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
@@ -153,6 +179,7 @@
               <span class="mv-player__handle">{{ youtube.split('/')[-1] }}</span>
             </span>
           </a>
+          {% endif %}
         </div>
       </div>
     </section>

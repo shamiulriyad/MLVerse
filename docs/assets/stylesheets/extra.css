@@ -1306,6 +1306,97 @@ body {
   color: var(--mv-accent);
 }
 
+/* Intro video variant: thumbnail link that becomes an embedded player */
+.mv-player--video:is(:hover, :focus-within) {
+  border-color: var(--mv-ink);
+}
+
+.mv-player--video .mv-player__screen,
+.mv-player--video:is(:hover, :focus-within) .mv-player__screen {
+  overflow: hidden;
+  background-color: var(--mv-ink);
+  border-bottom-color: var(--mv-ink);
+}
+
+.mv-player--video a.mv-player__screen:focus-visible {
+  outline-offset: -4px;
+}
+
+.mv-player__thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* crops the letterbox bars of the 4:3 thumbnail */
+}
+
+.mv-player--video .mv-player__play {
+  position: relative;
+  width: 3.6rem;
+  height: 3.6rem;
+  color: var(--mv-ink);
+  fill: var(--mv-paper);
+  transition: color var(--mv-dur) var(--mv-ease), fill var(--mv-dur) var(--mv-ease);
+}
+
+.mv-player--video a.mv-player__screen:is(:hover, :focus-visible) .mv-player__play {
+  color: var(--mv-on-accent);
+  fill: var(--mv-accent);
+}
+
+.mv-player__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mv-player__bar--video {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.75rem 0.9rem 0.4rem;
+}
+
+.mv-player__kicker {
+  font-family: var(--md-code-font-family);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mv-ink-muted);
+}
+
+.mv-player__title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--mv-ink);
+}
+
+.mv-player__bar--video .mv-player__channel {
+  flex-wrap: wrap;
+  column-gap: 0.5rem;
+  row-gap: 0;
+  min-height: 2.2rem;
+  font-size: 0.72rem;
+  color: var(--mv-ink);
+  text-decoration: none;
+  transition: color var(--mv-dur) var(--mv-ease);
+}
+
+.mv-player__bar--video .mv-player__channel:is(:hover, :focus-visible) {
+  color: var(--mv-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.mv-player__bar--video .mv-player__handle {
+  margin-left: 0.2rem;
+  font-weight: 400;
+}
+
 /* --- 03 · Roadmap timeline -------------------------------------------------- */
 .mv-timeline {
   position: relative;

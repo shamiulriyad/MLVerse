@@ -133,6 +133,7 @@ extra_css:
 
 extra_javascript:
   - assets/javascripts/mathjax.js
+  - assets/javascripts/video.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 # -----------------------------------------------------------------------------
@@ -141,6 +142,11 @@ extra_javascript:
 # -----------------------------------------------------------------------------
 extra:
   youtube_url: https://www.youtube.com/@shamiulriyaddev
+  # Homepage intro video ("Learn by watching"). Remove this block to show
+  # the channel placeholder instead. `id` is the part after youtu.be/.
+  intro_video:
+    id: A-WEqsv8jvw
+    title: "Build a RAG App That Cites Its Sources | rag-kit Tutorial (Python, Gemini, Qdrant)"
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/shamiulriyad/MLVerse

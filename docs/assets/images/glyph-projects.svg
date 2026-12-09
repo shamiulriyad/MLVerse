@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+  <!-- Section glyph (Practical Projects): a small blueprint grid with a box. -->
+  <g fill="none" stroke="#1C1C1E" stroke-linecap="round">
+    <path d="M14 6v36M22 6v36M30 6v36M38 6v36M6 14h36M6 22h36M6 30h36M6 38h36" stroke-width=".75" opacity=".35"/>
+    <rect x="6" y="6" width="36" height="36" rx="2" stroke-width="1.5"/>
+  </g>
+  <g fill="#FBFAF7" stroke="#1C1C1E" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M14 20h14v12H14z"/>
+    <path d="M14 20l5-5h14l-5 5z"/>
+    <path d="M28 20l5-5v12l-5 5z"/>
+  </g>
+  <path d="M14 36h14M14 34.5v3M28 34.5v3" fill="none" stroke="#2F5BD3" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

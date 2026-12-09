@@ -1,0 +1,73 @@
+# Build and deploy the MLVerse documentation website to GitHub Pages.
+#
+# This workflow NEVER creates a git commit or pushes a branch. The built site is
+# uploaded as a Pages artifact and published with actions/deploy-pages, so there
+# is no gh-pages branch and no github-actions[bot] commit anywhere in the repo.
+# The repository's only commit author stays the owner.
+#
+# - Push to main         -> build (strict) and deploy to GitHub Pages
+# - Pull request to main -> build (strict) only, no deployment
+# - Manual run           -> Actions tab > "Deploy documentation" > Run workflow
+#
+# One-time setup: Settings > Pages > Build and deployment > Source: "GitHub Actions".
+
+name: Deploy documentation
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+# Read-only access to the code. No "contents: write": the workflow cannot push.
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  # Never cancel a deployment mid-run; superseded PR builds can be cancelled.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build site (strict)
+        run: mkdocs build --strict
+
+      - name: Upload site artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

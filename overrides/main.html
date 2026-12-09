@@ -1,0 +1,43 @@
+{#-
+  MLVerse — base template extension ("The Lab Notebook" design).
+  - Loads the four type families with only the weights the design uses.
+    Theme font loading is disabled in mkdocs.yml (`font: false`).
+  - Adds Open Graph / Twitter meta tags for link previews.
+-#}
+{% extends "base.html" %}
+
+{% block fonts %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {#- Source Serif 4: display (400–600, optical sizes) · Inter: text and UI (400–600)
+      JetBrains Mono: code and entry numbers (400, 500) · Noto Sans Bengali: Bangla fallback -#}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..600;1,400&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
+  <style>
+    :root {
+      --md-text-font: "Inter", "Noto Sans Bengali";
+      --md-code-font: "JetBrains Mono";
+      --mv-display-font: "Source Serif 4", "Noto Sans Bengali", Georgia, "Times New Roman", serif;
+    }
+  </style>
+{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  {#- `page` is None on the 404 page, so every lookup falls back to site values. -#}
+  {%- set mv_title = (page.title ~ " · " ~ config.site_name) if (page and page.title and not page.is_homepage) else config.site_name -%}
+  {%- set mv_description = (page.meta.description if (page and page.meta and page.meta.description) else config.site_description) | striptags | trim -%}
+  {%- set mv_image = config.site_url ~ "assets/images/social-card.png" -%}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ mv_title | e }}">
+  <meta property="og:description" content="{{ mv_description | e }}">
+  <meta property="og:url" content="{{ (page.canonical_url if page else none) or config.site_url }}">
+  <meta property="og:image" content="{{ mv_image }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MLVerse — Explore. Learn. Implement.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ mv_title | e }}">
+  <meta name="twitter:description" content="{{ mv_description | e }}">
+  <meta name="twitter:image" content="{{ mv_image }}">
+{% endblock %}

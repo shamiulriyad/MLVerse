@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+  <!-- Section glyph (Mathematical Foundations): plotted axes with a sigma. -->
+  <g fill="none" stroke="#1C1C1E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 6v32h32"/>
+    <path d="M7.5 9 10 6l2.5 3M39 35.5l3 2.5-3 2.5"/>
+    <path d="M16 38v2M22 38v2M28 38v2M34 38v2M8 32h2M8 26h2M8 20h2M8 14h2"/>
+  </g>
+  <path d="M33 13H19l7.5 8.5L19 30h14" fill="none" stroke="#2F5BD3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

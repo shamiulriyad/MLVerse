@@ -1,0 +1,24 @@
+{#-
+  MLVerse — 404 page ("The Lab Notebook").
+  Served by GitHub Pages for any missing URL under the site. All links are
+  built with the `url` filter, which resolves from the site root here.
+-#}
+{% extends "main.html" %}
+
+{% block content %}
+  <div class="mv-404">
+    <img class="mv-404__art mv-art" src="{{ 'assets/images/empty-page.svg' | url }}" alt="" width="160" height="200">
+    <div class="mv-404__copy">
+      <p class="mv-404__code">Error 404 · Page not found</p>
+      <h1 class="mv-404__title">This page isn't in the notebook yet</h1>
+      <p class="mv-404__text">
+        The address may be mistyped, or the page may not have been written yet.
+        Learning material is added progressively.
+      </p>
+      <div class="mv-actions">
+        <a href="{{ nav.homepage.url | url }}" class="mv-btn mv-btn--primary">Go to the homepage</a>
+        <a href="{{ 'getting-started/' | url }}" class="mv-btn mv-btn--secondary">Read Getting Started</a>
+      </div>
+    </div>
+  </div>
+{% endblock %}

@@ -1,0 +1,364 @@
+{#-
+  MLVerse — landing page template ("The Lab Notebook").
+  Used by docs/index.md via `template: home.html`.
+  Pure HTML/CSS (no custom JavaScript), styled by docs/assets/stylesheets/extra.css.
+  Every section is a numbered notebook entry: a narrow margin column holds the
+  entry number and a short label; on small screens it folds above the content.
+-#}
+{% extends "main.html" %}
+
+{% set repo = config.repo_url %}
+{% set youtube = config.extra.youtube_url %}
+
+{#- The landing page replaces the docs container, so it renders inside
+    Material's <main> landmark. The id matches the "Skip to content" link. -#}
+{% block container %}
+  {%- set skip = page.toc | first -%}
+  <div class="mv-landing" id="{{ skip.id if skip is defined else 'mv-landing' }}" tabindex="-1">
+
+    {# ---------------------------------------------------------------- #}
+    {# Hero                                                             #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-hero" aria-labelledby="mv-hero-title">
+      <div class="mv-container mv-hero__inner">
+        <div class="mv-hero__copy">
+          <p class="mv-kicker">
+            <span class="mv-kicker__num" aria-hidden="true">No. 00</span>
+            <span>Open-source AI &amp; ML learning</span>
+          </p>
+          <h1 id="mv-hero-title" class="mv-hero__title">
+            <span>Learn AI &amp; Machine Learning.</span>
+            <span><mark class="mv-mark">One Step</mark> at a Time.</span>
+          </h1>
+          <p class="mv-hero__text">
+            An open-source learning space for understanding concepts, exploring
+            implementations, and building practical AI/ML knowledge.
+          </p>
+          <div class="mv-actions">
+            <a href="{{ 'getting-started/' | url }}" class="mv-btn mv-btn--primary">
+              Start learning
+              <span class="mv-btn__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="{{ repo }}" class="mv-btn mv-btn--secondary" target="_blank" rel="noopener">
+              <span class="mv-btn__icon" aria-hidden="true">{% include ".icons/fontawesome/brands/github.svg" %}</span>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <figure class="mv-hero__figure" aria-hidden="true">
+          <img class="mv-art" src="{{ 'assets/images/hero-notebook.svg' | url }}" alt="" width="560" height="440">
+        </figure>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
+    {# 01 · How MLVerse works: Watch -> Read -> Implement               #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-entry" aria-labelledby="mv-features-title">
+      <div class="mv-container mv-entry__grid">
+        <div class="mv-entry__margin" aria-hidden="true">
+          <span class="mv-entry__num">01</span>
+          <span class="mv-entry__label">Method</span>
+        </div>
+        <div class="mv-entry__body">
+          <header class="mv-entry__header">
+            <h2 id="mv-features-title" class="mv-entry__title">How MLVerse works</h2>
+            <p class="mv-entry__lead">
+              Each topic is taught in three connected formats, so you can watch,
+              read, and practise side by side.
+            </p>
+          </header>
+
+          <ol class="mv-path">
+            <li class="mv-path__step">
+              <a class="mv-path__link" href="{{ youtube }}" target="_blank" rel="noopener">
+                <span class="mv-path__node" aria-hidden="true"></span>
+                <span class="mv-path__verb">Watch</span>
+                <h3 class="mv-path__title">Video Lessons</h3>
+                <span class="mv-path__text">
+                  Structured video lessons and tutorials, organised into playlists on YouTube.
+                </span>
+                <span class="mv-path__more">YouTube channel <span aria-hidden="true">&rarr;</span></span>
+              </a>
+            </li>
+            <li class="mv-path__step">
+              <a class="mv-path__link" href="{{ 'getting-started/' | url }}">
+                <span class="mv-path__node" aria-hidden="true"></span>
+                <span class="mv-path__verb">Read</span>
+                <h3 class="mv-path__title">Learning Notes</h3>
+                <span class="mv-path__text">
+                  Organised notes covering concepts, explanations, and references.
+                </span>
+                <span class="mv-path__more">Read the documentation <span aria-hidden="true">&rarr;</span></span>
+              </a>
+            </li>
+            <li class="mv-path__step">
+              <a class="mv-path__link" href="{{ repo }}" target="_blank" rel="noopener">
+                <span class="mv-path__node" aria-hidden="true"></span>
+                <span class="mv-path__verb">Implement</span>
+                <h3 class="mv-path__title">Code &amp; Notebooks</h3>
+                <span class="mv-path__text">
+                  Practical Python implementations, Jupyter notebooks, and code examples.
+                </span>
+                <span class="mv-path__more">GitHub repository <span aria-hidden="true">&rarr;</span></span>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
+    {# 02 · Learn by watching (YouTube)                                 #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-entry" aria-labelledby="mv-video-title">
+      <div class="mv-container mv-entry__grid">
+        <div class="mv-entry__margin" aria-hidden="true">
+          <span class="mv-entry__num">02</span>
+          <span class="mv-entry__label">Lessons</span>
+        </div>
+        <div class="mv-entry__body mv-video">
+          <div class="mv-video__copy">
+            <h2 id="mv-video-title" class="mv-entry__title">Learn by watching</h2>
+            <p class="mv-entry__lead">
+              Video lessons are published on the MLVerse YouTube channel. Each lesson
+              links back to its notes and code here, so you can pause, read, and try
+              it yourself.
+            </p>
+            <div class="mv-actions">
+              <a href="{{ youtube }}?sub_confirmation=1" class="mv-btn mv-btn--primary" target="_blank" rel="noopener">
+                <span class="mv-btn__icon" aria-hidden="true">{% include ".icons/fontawesome/brands/youtube.svg" %}</span>
+                Subscribe on YouTube
+              </a>
+              <a href="{{ youtube }}" class="mv-btn mv-btn--secondary" target="_blank" rel="noopener">
+                Visit the channel
+              </a>
+            </div>
+          </div>
+
+          <a class="mv-player" href="{{ youtube }}" target="_blank" rel="noopener" aria-label="Open the MLVerse YouTube channel">
+            <span class="mv-player__screen">
+              <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
+                <circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M26 21.5 L44 32 L26 42.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+              <span class="mv-player__note">Lessons are published progressively</span>
+            </span>
+            <span class="mv-player__bar">
+              <span class="mv-player__channel">
+                <img class="mv-art" src="{{ config.theme.logo | url }}" alt="" width="20" height="20">
+                MLVerse on YouTube
+              </span>
+              <span class="mv-player__handle">{{ youtube.split('/')[-1] }}</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
+    {# 03 · Learning roadmap (neutral placeholders only)                #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-entry" aria-labelledby="mv-roadmap-title">
+      <div class="mv-container mv-entry__grid">
+        <div class="mv-entry__margin" aria-hidden="true">
+          <span class="mv-entry__num">03</span>
+          <span class="mv-entry__label">Roadmap</span>
+        </div>
+        <div class="mv-entry__body mv-split">
+          <header class="mv-entry__header mv-split__aside">
+            <h2 id="mv-roadmap-title" class="mv-entry__title">Learning roadmap</h2>
+            <p class="mv-entry__lead">
+              The roadmap is a sequence of modules. Content is added progressively,
+              and each module links its video, notes, and code once it is published.
+            </p>
+            <a href="{{ 'roadmap/' | url }}" class="mv-textlink">
+              View the full roadmap <span aria-hidden="true">&rarr;</span>
+            </a>
+          </header>
+
+          <ol class="mv-timeline">
+            {% for n in ["01", "02", "03", "04", "05", "06"] %}
+              <li class="mv-timeline__item">
+                <span class="mv-timeline__num" aria-hidden="true">{{ n }}</span>
+                <span class="mv-timeline__title">Learning Module {{ n }}</span>
+                <span class="mv-stamp">Coming soon</span>
+              </li>
+            {% endfor %}
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
+    {# 04 · Learning resources (navigation categories only)             #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-entry" aria-labelledby="mv-resources-title">
+      <div class="mv-container mv-entry__grid">
+        <div class="mv-entry__margin" aria-hidden="true">
+          <span class="mv-entry__num">04</span>
+          <span class="mv-entry__label">Library</span>
+        </div>
+        <div class="mv-entry__body mv-split">
+          <header class="mv-entry__header mv-split__aside">
+            <h2 id="mv-resources-title" class="mv-entry__title">Learning resources</h2>
+            <p class="mv-entry__lead">
+              Material is organised by category, from programming and mathematics
+              to applied projects.
+            </p>
+            <a href="{{ 'resources/' | url }}" class="mv-textlink">
+              Browse all resources <span aria-hidden="true">&rarr;</span>
+            </a>
+          </header>
+
+          <ul class="mv-index">
+            {% set categories = [
+              ("Python Resources", "Programming tools, libraries, and environment setup.", "python/", "glyph-python.svg"),
+              ("Mathematical Foundations", "The mathematics that supports AI and ML.", "foundations/", "glyph-foundations.svg"),
+              ("Machine Learning", "Core machine learning concepts and practice.", "machine-learning/", "glyph-machine-learning.svg"),
+              ("Deep Learning", "Neural networks and modern deep learning.", "deep-learning/", "glyph-deep-learning.svg"),
+              ("Practical Projects", "End-to-end, hands-on project work.", "projects/", "glyph-projects.svg"),
+            ] %}
+            {% for title, text, href, glyph in categories %}
+              <li>
+                <a class="mv-index__row" href="{{ href | url }}">
+                  <img class="mv-index__glyph mv-art" src="{{ ('assets/images/' ~ glyph) | url }}" alt="" width="40" height="40">
+                  <span class="mv-index__body">
+                    <span class="mv-index__title">{{ title }}</span>
+                    <span class="mv-index__text">{{ text }}</span>
+                  </span>
+                  <span class="mv-index__arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
+    {# 05 · FAQ (native <details>, no JavaScript)                       #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-entry" aria-labelledby="mv-faq-title">
+      <div class="mv-container mv-entry__grid">
+        <div class="mv-entry__margin" aria-hidden="true">
+          <span class="mv-entry__num">05</span>
+          <span class="mv-entry__label">Questions</span>
+        </div>
+        <div class="mv-entry__body mv-split">
+          <header class="mv-entry__header mv-split__aside">
+            <h2 id="mv-faq-title" class="mv-entry__title">Frequently asked questions</h2>
+            <p class="mv-entry__lead">
+              Something else on your mind? Ask in the repository's issues.
+            </p>
+            <a href="{{ repo }}/issues" class="mv-textlink" target="_blank" rel="noopener">
+              Open an issue <span aria-hidden="true">&rarr;</span>
+            </a>
+          </header>
+
+          <div class="mv-faq">
+            <details class="mv-faq__item">
+              <summary>Is MLVerse free?</summary>
+              <p>
+                Yes. Everything on MLVerse is free to use, and the project is open
+                source under the MIT License.
+              </p>
+            </details>
+            <details class="mv-faq__item">
+              <summary>Who is MLVerse for?</summary>
+              <p>
+                Anyone who wants to learn Artificial Intelligence and Machine Learning,
+                from understanding the concepts to implementing them in code.
+              </p>
+            </details>
+            <details class="mv-faq__item">
+              <summary>What do I need to get started?</summary>
+              <p>
+                A web browser is enough to read the notes and watch the lessons. To run
+                the code and notebooks yourself, you will need Python installed on your
+                computer. See <a href="{{ 'getting-started/' | url }}">Getting Started</a>.
+              </p>
+            </details>
+            <details class="mv-faq__item">
+              <summary>How often is new content added?</summary>
+              <p>
+                Content is published progressively, module by module. Watch the
+                <a href="{{ repo }}" target="_blank" rel="noopener">GitHub repository</a> or
+                subscribe on <a href="{{ youtube }}" target="_blank" rel="noopener">YouTube</a>
+                to hear about new lessons.
+              </p>
+            </details>
+            <details class="mv-faq__item">
+              <summary>Who makes MLVerse?</summary>
+              <p>
+                MLVerse is a solo project. Every lesson, note, and line of code is
+                created and maintained by one author, Riyad.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {# ---------------------------------------------------------------- #}
+    {# 06 · Open source / repository tree                               #}
+    {# ---------------------------------------------------------------- #}
+    <section class="mv-entry mv-entry--muted" aria-labelledby="mv-oss-title">
+      <div class="mv-container mv-entry__grid">
+        <div class="mv-entry__margin" aria-hidden="true">
+          <span class="mv-entry__num">06</span>
+          <span class="mv-entry__label">Source</span>
+        </div>
+        <div class="mv-entry__body mv-oss">
+          <div class="mv-oss__copy">
+            <h2 id="mv-oss-title" class="mv-entry__title">Built for Learning. Open for Everyone.</h2>
+            <p class="mv-entry__lead">
+              MLVerse is developed in the open by a single author. The repository holds
+              the source code, Jupyter notebooks, and learning notes behind every lesson,
+              free for anyone to read, run, and learn from.
+            </p>
+            <div class="mv-actions">
+              <a href="{{ repo }}" class="mv-btn mv-btn--primary" target="_blank" rel="noopener">
+                <span class="mv-btn__icon" aria-hidden="true">{% include ".icons/fontawesome/brands/github.svg" %}</span>
+                View on GitHub
+              </a>
+              <a href="{{ 'roadmap/' | url }}" class="mv-btn mv-btn--secondary">
+                View the roadmap
+              </a>
+            </div>
+          </div>
+
+          <div class="mv-tree">
+            <p class="mv-tree__label">
+              <span class="mv-tree__label-icon" aria-hidden="true">{% include ".icons/material/source-repository.svg" %}</span>
+              {{ config.repo_name }}
+            </p>
+            <ul class="mv-tree__list" aria-label="Repository folders">
+              {% set folders = [
+                ("docs/", "Website pages and notes", repo ~ "/tree/main/docs"),
+                ("notebooks/", "Jupyter notebooks", repo ~ "/tree/main/notebooks"),
+                ("code/", "Python source code", repo ~ "/tree/main/code"),
+                ("notes/", "Supplementary notes", repo ~ "/tree/main/notes"),
+                ("resources/", "Reference material", repo ~ "/tree/main/resources"),
+              ] %}
+              {% for name, text, href in folders %}
+                <li>
+                  <a href="{{ href }}" target="_blank" rel="noopener" class="mv-tree__row">
+                    <span class="mv-tree__branch" aria-hidden="true">{{ "└──" if loop.last else "├──" }}</span>
+                    <span class="mv-tree__name">{{ name }}</span>
+                    <span class="mv-tree__text">{{ text }}</span>
+                  </a>
+                </li>
+              {% endfor %}
+            </ul>
+            <a class="mv-tree__foot" href="{{ 'getting-started/' | url }}#run-the-website-locally">
+              Run the website locally <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+{% endblock %}

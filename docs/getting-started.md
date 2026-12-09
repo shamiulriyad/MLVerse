@@ -12,8 +12,9 @@ organised so you can find your way around as new material is published.
 </div>
 
 !!! info "Content is added progressively"
-    MLVerse is in its foundation phase. The structure of the site is in place,
-    and learning material will be published section by section. Follow the
+    The first lesson is live:
+    [K-Means Clustering](machine-learning/k-means-clustering.md) in the Machine
+    Learning section. More material is published section by section; follow the
     [GitHub repository](https://github.com/shamiulriyad/MLVerse) to see updates
     as they land.
 

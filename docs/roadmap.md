@@ -14,8 +14,8 @@ one place.
 </div>
 
 !!! note "Content is added progressively"
-    The modules below are placeholders. Topics will be announced and linked here
-    as each module is published.
+    Module 01 is live. The remaining modules are placeholders: their topics will
+    be announced and linked here as each one is published.
 
 ## Modules
 
@@ -26,9 +26,9 @@ one place.
 -->
 <div class="mv-roadmap" markdown>
 
-1.  **Learning Module 01** <span class="mv-stamp">Coming soon</span>
+1.  **Learning Module 01** <span class="mv-stamp mv-stamp--live">Notes live</span>
 
-    Topic: To be announced · Video: – · Notes: – · Code: –
+    Topic: [K-Means Clustering: Theory and Intuition](machine-learning/k-means-clustering.md) · Video: coming soon · Notes: [Read](machine-learning/k-means-clustering.md) · Code: –
 
 1.  **Learning Module 02** <span class="mv-stamp">Coming soon</span>
 

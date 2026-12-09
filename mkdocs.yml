@@ -145,8 +145,8 @@ extra:
   # Homepage intro video ("Learn by watching"). Remove this block to show
   # the channel placeholder instead. `id` is the part after youtu.be/.
   intro_video:
-    id: A-WEqsv8jvw
-    title: "Build a RAG App That Cites Its Sources | rag-kit Tutorial (Python, Gemini, Qdrant)"
+    id: d9Vjs_HPK3w
+    title: "Introducing MLVerse: Learn AI & Machine Learning, One Step at a Time"
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/shamiulriyad/MLVerse

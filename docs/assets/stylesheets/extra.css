@@ -2178,3 +2178,158 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================================================
+   Lesson page header: facts strip, actions and the "In this lesson" map
+   ========================================================================== */
+
+/* Facts strip: an even grid of labelled facts under the intro (4 across,
+   2 x 2 on phones). Each cell draws its divider as a shadow on its left and
+   top edge; overflow clips the ones on the outer edges.
+   ul:not([hidden]) outranks Material's flow-root list rule. */
+.md-content__inner > ul.mv-lesson-meta {
+  max-width: none;
+}
+
+.md-typeset ul.mv-lesson-meta:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  margin: 0 0 1.3rem;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  border: 1px solid var(--mv-rule);
+  border-radius: var(--mv-radius);
+  font-size: 0.86em;
+  line-height: 1.4;
+  color: var(--mv-ink);
+}
+
+.md-typeset ul.mv-lesson-meta > li {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  box-shadow: -1px 0 0 var(--mv-rule), 0 -1px 0 var(--mv-rule);
+  font-weight: 500;
+}
+
+.md-typeset ul.mv-lesson-meta > li > span {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-family: var(--md-code-font-family);
+  font-size: 0.7em;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mv-ink-muted);
+}
+
+.md-typeset .mv-lesson-actions {
+  margin: 0 0 1.6rem;
+}
+
+.md-typeset .mv-lesson-actions .mv-btn__icon svg {
+  fill: currentColor;
+}
+
+/* The map: every section of the page, numbered like the h2 entries */
+.md-typeset .mv-lesson-map {
+  margin: 0 0 1rem;
+  padding: 1.1rem 1.2rem 0.6rem;
+  background-color: var(--mv-paper-2);
+  border: 1px solid var(--mv-rule);
+  border-radius: var(--mv-radius);
+}
+
+.md-typeset .mv-lesson-map__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+  margin: 0 0 0.9rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--mv-rule);
+  font-size: 1.05em;
+  font-weight: 600;
+  color: var(--mv-ink);
+}
+
+.md-typeset .mv-lesson-map__head > span,
+.md-typeset .mv-lesson-map__part > span {
+  font-family: var(--md-code-font-family);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mv-ink-muted);
+}
+
+.md-typeset .mv-lesson-map__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  gap: 0.4rem 1.4rem;
+}
+
+.md-typeset .mv-lesson-map__group {
+  min-width: 0;
+  margin-bottom: 0.6rem;
+}
+
+.md-typeset .mv-lesson-map__part {
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+  font-size: 0.9em;
+  color: var(--mv-ink);
+}
+
+.md-typeset .mv-lesson-map__part > span {
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+.md-typeset .mv-lesson-map ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .mv-lesson-map ol > li {
+  margin: 0;
+}
+
+.md-typeset .mv-lesson-map ol a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0 -0.45rem;
+  padding: 0.28rem 0.45rem;
+  border-radius: var(--mv-radius-sm);
+  font-size: 0.88em;
+  line-height: 1.4;
+  color: var(--mv-ink);
+  text-decoration: none;
+  transition: background-color var(--mv-dur) var(--mv-ease), color var(--mv-dur) var(--mv-ease);
+}
+
+.md-typeset .mv-lesson-map ol a:is(:hover, :focus-visible) {
+  background-color: var(--mv-accent-wash);
+  color: var(--mv-accent-ink);
+}
+
+.md-typeset .mv-lesson-map__num {
+  flex: none;
+  font-family: var(--md-code-font-family);
+  font-size: 0.78em;
+  letter-spacing: 0.04em;
+  color: var(--mv-ink-muted);
+}
+
+.md-typeset .mv-lesson-map ol a:is(:hover, :focus-visible) .mv-lesson-map__num {
+  color: inherit;
+}
+
+@media screen and (max-width: 30em) {
+  .md-typeset .mv-lesson-actions .mv-btn {
+    flex: 1 1 auto;
+  }
+}

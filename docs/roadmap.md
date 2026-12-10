@@ -26,9 +26,9 @@ one place.
 -->
 <div class="mv-roadmap" markdown>
 
-1.  **Learning Module 01** <span class="mv-stamp mv-stamp--live">Notes live</span>
+1.  **Learning Module 01** <span class="mv-stamp mv-stamp--live">Live</span>
 
-    Topic: [K-Means Clustering: Theory and Intuition](machine-learning/k-means-clustering.md) · Video: coming soon · Notes: [Read](machine-learning/k-means-clustering.md) · Code: –
+    Topic: [K-Means Clustering: Theory and Intuition](machine-learning/k-means-clustering.md) · Video: [Watch](https://youtu.be/0EebDZBKfHk) · Notes: [Read](machine-learning/k-means-clustering.md) · Code: –
 
 1.  **Learning Module 02** <span class="mv-stamp">Coming soon</span>
 

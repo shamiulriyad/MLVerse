@@ -7,9 +7,9 @@ working notes that support the lessons.
 
 ## Published notes
 
-| Note | Section | Full lesson |
-| ---- | ------- | ----------- |
-| [K-Means Clustering: quick reference](machine-learning/k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) |
+| Note | Section | Full lesson | Video |
+| ---- | ------- | ----------- | ----- |
+| [K-Means Clustering: quick reference](machine-learning/k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) | [YouTube](https://youtu.be/0EebDZBKfHk) |
 
 ## Notes here vs. the website
 

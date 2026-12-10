@@ -12,72 +12,11 @@ clustering is, how K-Means works step by step, the mathematics behind it, and a
 complete example worked out by hand.
 </div>
 
-<ul class="mv-lesson-meta" aria-label="About this lesson">
-  <li><span>Module</span> 01</li>
-  <li><span>Format</span> Theory only</li>
-  <li><span>Video</span> 17 min</li>
-  <li><span>Reading</span> about 20 min</li>
-</ul>
-
-<div class="mv-actions mv-lesson-actions">
-  <a class="mv-btn mv-btn--primary" href="#video-lesson"><span class="mv-btn__icon"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>Watch the video</a>
-  <a class="mv-btn mv-btn--secondary" href="#learning-objectives">Start reading <span class="mv-btn__arrow" aria-hidden="true">&darr;</span></a>
-  <a class="mv-btn mv-btn--secondary" href="https://github.com/shamiulriyad/MLVerse/blob/main/notes/machine-learning/k-means-clustering.md">Quick reference</a>
-</div>
-
-<nav class="mv-lesson-map" aria-labelledby="mv-lesson-map-title">
-  <p class="mv-lesson-map__head" id="mv-lesson-map-title">In this lesson <span>15 sections · 5 parts</span></p>
-  <div class="mv-lesson-map__grid">
-  <div class="mv-lesson-map__group">
-    <p class="mv-lesson-map__part"><span>Part 1</span> Start here</p>
-    <ol>
-      <li><a href="#video-lesson"><span class="mv-lesson-map__num">01</span>Video lesson</a></li>
-      <li><a href="#learning-objectives"><span class="mv-lesson-map__num">02</span>Learning objectives</a></li>
-      <li><a href="#prerequisites"><span class="mv-lesson-map__num">03</span>Prerequisites</a></li>
-    </ol>
-  </div>
-  <div class="mv-lesson-map__group">
-    <p class="mv-lesson-map__part"><span>Part 2</span> Core ideas</p>
-    <ol>
-      <li><a href="#clustering-fundamentals"><span class="mv-lesson-map__num">04</span>Clustering fundamentals</a></li>
-      <li><a href="#k-means-concepts"><span class="mv-lesson-map__num">05</span>K-Means concepts</a></li>
-    </ol>
-  </div>
-  <div class="mv-lesson-map__group">
-    <p class="mv-lesson-map__part"><span>Part 3</span> How it works</p>
-    <ol>
-      <li><a href="#algorithm-workflow"><span class="mv-lesson-map__num">06</span>Algorithm workflow</a></li>
-      <li><a href="#mathematical-formulas"><span class="mv-lesson-map__num">07</span>Mathematical formulas</a></li>
-      <li><a href="#complete-numerical-example"><span class="mv-lesson-map__num">08</span>Worked example, by hand</a></li>
-    </ol>
-  </div>
-  <div class="mv-lesson-map__group">
-    <p class="mv-lesson-map__part"><span>Part 4</span> In practice</p>
-    <ol>
-      <li><a href="#advantages-and-limitations"><span class="mv-lesson-map__num">09</span>Advantages and limitations</a></li>
-      <li><a href="#practical-considerations"><span class="mv-lesson-map__num">10</span>Practical considerations</a></li>
-      <li><a href="#applications"><span class="mv-lesson-map__num">11</span>Applications</a></li>
-      <li><a href="#common-beginner-mistakes"><span class="mv-lesson-map__num">12</span>Common beginner mistakes</a></li>
-    </ol>
-  </div>
-  <div class="mv-lesson-map__group">
-    <p class="mv-lesson-map__part"><span>Part 5</span> Review</p>
-    <ol>
-      <li><a href="#key-takeaways"><span class="mv-lesson-map__num">13</span>Key takeaways</a></li>
-      <li><a href="#check-your-understanding"><span class="mv-lesson-map__num">14</span>Check your understanding</a></li>
-      <li><a href="#learning-resources"><span class="mv-lesson-map__num">15</span>Learning resources</a></li>
-    </ol>
-  </div>
-  </div>
-</nav>
-
-## Video lesson
-
 <div class="mv-player mv-player--video mv-lesson-video">
   <a class="mv-player__screen" href="https://www.youtube.com/watch?v=0EebDZBKfHk" target="_blank" rel="noopener"
      data-mv-video="0EebDZBKfHk" data-mv-title="K-Means Clustering Explained | Theory, Math &amp; Step-by-Step Example | MLVerse"
      aria-label="Play the video lesson: K-Means Clustering Explained (YouTube)">
-    <img class="mv-player__thumb" src="https://i.ytimg.com/vi/0EebDZBKfHk/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img class="mv-player__thumb" src="https://i.ytimg.com/vi/0EebDZBKfHk/maxresdefault.jpg" alt="" width="1280" height="720" decoding="async">
     <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
       <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="1.5"/>
       <path d="M26 21.5 L44 32 L26 42.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
@@ -93,8 +32,63 @@ complete example worked out by hand.
   </div>
 </div>
 
-The video follows the same order as this page, so you can watch a section and
-then read it here at your own pace.
+<ul class="mv-lesson-meta" aria-label="About this lesson">
+  <li><span>Module</span> 01</li>
+  <li><span>Format</span> Theory only</li>
+  <li><span>Video</span> 17 min</li>
+  <li><span>Reading</span> about 20 min</li>
+</ul>
+
+<div class="mv-actions mv-lesson-actions">
+  <a class="mv-btn mv-btn--primary" href="#learning-objectives">Start reading <span class="mv-btn__arrow" aria-hidden="true">&darr;</span></a>
+  <a class="mv-btn mv-btn--secondary" href="https://github.com/shamiulriyad/MLVerse/blob/main/notes/machine-learning/k-means-clustering.md">Quick reference</a>
+  <a class="mv-btn mv-btn--secondary" href="https://youtu.be/0EebDZBKfHk" target="_blank" rel="noopener">Watch on YouTube</a>
+</div>
+
+<nav class="mv-lesson-map" aria-labelledby="mv-lesson-map-title">
+  <p class="mv-lesson-map__head" id="mv-lesson-map-title">In this lesson <span>14 sections · 5 parts</span></p>
+  <div class="mv-lesson-map__grid">
+  <div class="mv-lesson-map__group">
+    <p class="mv-lesson-map__part"><span>Part 1</span> Start here</p>
+    <ol>
+      <li><a href="#learning-objectives"><span class="mv-lesson-map__num">01</span>Learning objectives</a></li>
+      <li><a href="#prerequisites"><span class="mv-lesson-map__num">02</span>Prerequisites</a></li>
+    </ol>
+  </div>
+  <div class="mv-lesson-map__group">
+    <p class="mv-lesson-map__part"><span>Part 2</span> Core ideas</p>
+    <ol>
+      <li><a href="#clustering-fundamentals"><span class="mv-lesson-map__num">03</span>Clustering fundamentals</a></li>
+      <li><a href="#k-means-concepts"><span class="mv-lesson-map__num">04</span>K-Means concepts</a></li>
+    </ol>
+  </div>
+  <div class="mv-lesson-map__group">
+    <p class="mv-lesson-map__part"><span>Part 3</span> How it works</p>
+    <ol>
+      <li><a href="#algorithm-workflow"><span class="mv-lesson-map__num">05</span>Algorithm workflow</a></li>
+      <li><a href="#mathematical-formulas"><span class="mv-lesson-map__num">06</span>Mathematical formulas</a></li>
+      <li><a href="#complete-numerical-example"><span class="mv-lesson-map__num">07</span>Worked example, by hand</a></li>
+    </ol>
+  </div>
+  <div class="mv-lesson-map__group">
+    <p class="mv-lesson-map__part"><span>Part 4</span> In practice</p>
+    <ol>
+      <li><a href="#advantages-and-limitations"><span class="mv-lesson-map__num">08</span>Advantages and limitations</a></li>
+      <li><a href="#practical-considerations"><span class="mv-lesson-map__num">09</span>Practical considerations</a></li>
+      <li><a href="#applications"><span class="mv-lesson-map__num">10</span>Applications</a></li>
+      <li><a href="#common-beginner-mistakes"><span class="mv-lesson-map__num">11</span>Common beginner mistakes</a></li>
+    </ol>
+  </div>
+  <div class="mv-lesson-map__group">
+    <p class="mv-lesson-map__part"><span>Part 5</span> Review</p>
+    <ol>
+      <li><a href="#key-takeaways"><span class="mv-lesson-map__num">12</span>Key takeaways</a></li>
+      <li><a href="#check-your-understanding"><span class="mv-lesson-map__num">13</span>Check your understanding</a></li>
+      <li><a href="#learning-resources"><span class="mv-lesson-map__num">14</span>Learning resources</a></li>
+    </ol>
+  </div>
+  </div>
+</nav>
 
 ## Learning objectives
 

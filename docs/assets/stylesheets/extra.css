@@ -2333,3 +2333,8 @@ body {
     flex: 1 1 auto;
   }
 }
+
+/* Lesson video at the top of a lesson page, right under the intro */
+.md-typeset .mv-lesson-video {
+  margin: 0 0 1.2rem;
+}

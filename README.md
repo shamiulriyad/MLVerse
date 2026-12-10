@@ -35,6 +35,7 @@ combining video lessons, practical implementations, notes, and learning resource
 | Module | Topic | Notes | Video | Code |
 | ------ | ----- | ----- | ----- | ---- |
 | 01 | K-Means Clustering: Theory and Intuition | [Website](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) · [Quick reference](notes/machine-learning/k-means-clustering.md) | [Watch on YouTube](https://youtu.be/0EebDZBKfHk) | – |
+| – | Modified K-Means: Farthest-Pair Initialization (K = 2), a proposed method | [Website](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) · [Quick reference](notes/machine-learning/modified-k-means-clustering.md) | Coming soon | – |
 
 ## Features
 
@@ -73,7 +74,8 @@ MLVerse/
 │   ├── foundations/index.md
 │   ├── machine-learning/
 │   │   ├── index.md
-│   │   └── k-means-clustering.md
+│   │   ├── k-means-clustering.md
+│   │   └── modified-k-means-clustering.md
 │   ├── deep-learning/index.md
 │   ├── projects/index.md
 │   └── assets/

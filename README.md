@@ -34,7 +34,7 @@ combining video lessons, practical implementations, notes, and learning resource
 
 | Module | Topic | Notes | Video | Code |
 | ------ | ----- | ----- | ----- | ---- |
-| 01 | K-Means Clustering: Theory and Intuition | [Website](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) · [Quick reference](notes/machine-learning/k-means-clustering.md) | Coming soon | – |
+| 01 | K-Means Clustering: Theory and Intuition | [Website](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) · [Quick reference](notes/machine-learning/k-means-clustering.md) | [Watch on YouTube](https://youtu.be/0EebDZBKfHk) | – |
 
 ## Features
 

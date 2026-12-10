@@ -3,6 +3,7 @@
 Module 01 · Machine Learning · Theory only.
 Full lesson: [K-Means Clustering on the MLVerse website](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/)
 (source: [`docs/machine-learning/k-means-clustering.md`](../../docs/machine-learning/k-means-clustering.md)).
+Video lesson: [K-Means Clustering Explained on YouTube](https://youtu.be/0EebDZBKfHk).
 
 ## In one sentence
 

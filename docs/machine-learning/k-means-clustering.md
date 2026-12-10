@@ -30,8 +30,8 @@ complete example worked out by hand.
 
     ---
 
-    Coming soon to the
-    [MLVerse YouTube channel](https://www.youtube.com/@shamiulriyaddev).
+    [Watch on YouTube](https://youtu.be/0EebDZBKfHk): the full lesson, 17 minutes,
+    with English subtitles.
 
 -   :material-map-outline: __Roadmap__
 
@@ -40,6 +40,31 @@ complete example worked out by hand.
     Module 01 of the [Learning Roadmap](../roadmap.md).
 
 </div>
+
+## Video lesson
+
+<div class="mv-player mv-player--video mv-lesson-video">
+  <a class="mv-player__screen" href="https://www.youtube.com/watch?v=0EebDZBKfHk" target="_blank" rel="noopener"
+     data-mv-video="0EebDZBKfHk" data-mv-title="K-Means Clustering Explained | Theory, Math &amp; Step-by-Step Example | MLVerse"
+     aria-label="Play the video lesson: K-Means Clustering Explained (YouTube)">
+    <img class="mv-player__thumb" src="https://i.ytimg.com/vi/0EebDZBKfHk/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
+      <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M26 21.5 L44 32 L26 42.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </svg>
+  </a>
+  <div class="mv-player__bar mv-player__bar--video">
+    <span class="mv-player__kicker">Module 01 · Video lesson</span>
+    <span class="mv-player__title">K-Means Clustering Explained: Theory, Math &amp; Step-by-Step Example</span>
+    <a class="mv-player__channel" href="https://www.youtube.com/@shamiulriyaddev" target="_blank" rel="noopener">
+      MLVerse on YouTube
+      <span class="mv-player__handle">@shamiulriyaddev</span>
+    </a>
+  </div>
+</div>
+
+The video follows the same order as this page, so you can watch a section and
+then read it here at your own pace.
 
 ## Learning objectives
 

@@ -20,7 +20,7 @@ Core machine learning concepts, explanations, and practical implementations.
     Theory and intuition: clusters, centroids, Euclidean distance, the
     algorithm step by step, WCSS, and a complete example worked by hand.
 
-    **Module 01** · Notes live · Video coming soon
+    **Module 01** · [Notes](k-means-clustering.md) · [Video](https://youtu.be/0EebDZBKfHk)
 
 </div>
 

@@ -22,6 +22,16 @@ Core machine learning concepts, explanations, and practical implementations.
 
     **Module 01** · [Notes](k-means-clustering.md) · [Video](https://youtu.be/0EebDZBKfHk)
 
+-   :material-vector-line: __[Modified K-Means (Farthest Pair)](modified-k-means-clustering.md)__
+
+    ---
+
+    A proposed change to K-Means for K = 2: start from the two farthest data
+    points. Algorithm, a five-point example worked by hand, limitations and an
+    evaluation plan.
+
+    **Builds on Module 01** · Notes live · Video coming soon
+
 </div>
 
 More topics are added progressively. See the [Learning Roadmap](../roadmap.md)
@@ -38,6 +48,7 @@ Pages in this section bring together:
 ## Pages in this section
 
 - [K-Means Clustering: Theory and Intuition](k-means-clustering.md): clusters, centroids, the algorithm step by step, WCSS and a fully worked example.
+- [Modified K-Means: Farthest-Pair Initialization (K = 2)](modified-k-means-clustering.md): a proposed initialization that starts from the two farthest points, with a worked example, its limitations and an evaluation plan.
 
 ## Keep learning
 

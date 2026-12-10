@@ -74,6 +74,7 @@ nav:
       - Machine Learning:
           - machine-learning/index.md
           - K-Means Clustering: machine-learning/k-means-clustering.md
+          - Modified K-Means (Farthest Pair): machine-learning/modified-k-means-clustering.md
       - Deep Learning: deep-learning/index.md
       - Practical Projects: projects/index.md
   - Resources: resources.md

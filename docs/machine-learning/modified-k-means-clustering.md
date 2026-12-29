@@ -14,6 +14,26 @@ mathematics, a complete example worked by hand, and an honest look at what the
 modification can and cannot do.
 </div>
 
+<div class="mv-player mv-player--video mv-lesson-video">
+  <a class="mv-player__screen" href="https://www.youtube.com/watch?v=YpzPiyNy3OA" target="_blank" rel="noopener"
+     data-mv-video="YpzPiyNy3OA" data-mv-title="Modified K-Means Clustering: Farthest-Pair Initialization (K = 2) | Step-by-Step Example | MLVerse"
+     aria-label="Play the video lesson: Modified K-Means Clustering, Farthest-Pair Initialization (YouTube)">
+    <img class="mv-player__thumb" src="../../assets/images/video-modified-k-means.jpg" alt="" width="1280" height="720" decoding="async">
+    <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
+      <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M26 21.5 L44 32 L26 42.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </svg>
+  </a>
+  <div class="mv-player__bar mv-player__bar--video">
+    <span class="mv-player__kicker">Builds on Module 01 · Video lesson</span>
+    <span class="mv-player__title">Modified K-Means Clustering: Farthest-Pair Initialization (K = 2)</span>
+    <a class="mv-player__channel" href="https://www.youtube.com/@shamiulriyaddev" target="_blank" rel="noopener">
+      MLVerse on YouTube
+      <span class="mv-player__handle">@shamiulriyaddev</span>
+    </a>
+  </div>
+</div>
+
 !!! warning "A proposed modification, not an established algorithm"
     Farthest-pair initialization is presented here as a **proposal to study**.
     It has not been shown to produce better clusterings than Standard K-Means.
@@ -34,8 +54,8 @@ modification can and cannot do.
 
     ---
 
-    Coming soon to the
-    [MLVerse YouTube channel](https://www.youtube.com/@shamiulriyaddev).
+    [Watch on YouTube](https://youtu.be/YpzPiyNy3OA): the full lesson, 17 minutes,
+    with English subtitles.
 
 -   :material-arrow-left-circle-outline: __Prerequisite__
 

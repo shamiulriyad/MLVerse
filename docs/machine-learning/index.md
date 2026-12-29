@@ -32,6 +32,15 @@ Core machine learning concepts, explanations, and practical implementations.
 
     **Module 02** · [Notes](modified-k-means-clustering.md) · [Video](https://youtu.be/YpzPiyNy3OA)
 
+-   :material-dots-hexagon: __[DBSCAN](dbscan.md)__
+
+    ---
+
+    Clustering by density: ε and MinPts, core, border and noise points, a
+    seven-point example worked by hand, and how to choose the parameters.
+
+    **Module 03** · [Notes](dbscan.md) · [Video](https://youtu.be/PfaDDR_A0Ac)
+
 </div>
 
 More topics are added progressively. See the [Learning Roadmap](../roadmap.md)
@@ -49,6 +58,7 @@ Pages in this section bring together:
 
 - [K-Means Clustering: Theory and Intuition](k-means-clustering.md): clusters, centroids, the algorithm step by step, WCSS and a fully worked example.
 - [Modified K-Means: Farthest-Pair Initialization (K = 2)](modified-k-means-clustering.md): a proposed initialization that starts from the two farthest points, with a worked example, its limitations and an evaluation plan.
+- [DBSCAN: Density-Based Clustering](dbscan.md): density, core, border and noise points, a fully worked example, choosing ε and MinPts, and practical limitations.
 
 ## Keep learning
 

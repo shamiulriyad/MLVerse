@@ -25,7 +25,7 @@ modification can and cannot do.
     </svg>
   </a>
   <div class="mv-player__bar mv-player__bar--video">
-    <span class="mv-player__kicker">Builds on Module 01 · Video lesson</span>
+    <span class="mv-player__kicker">Module 02 · Video lesson</span>
     <span class="mv-player__title">Modified K-Means Clustering: Farthest-Pair Initialization (K = 2)</span>
     <a class="mv-player__channel" href="https://www.youtube.com/@shamiulriyaddev" target="_blank" rel="noopener">
       MLVerse on YouTube

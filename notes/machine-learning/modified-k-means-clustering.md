@@ -1,6 +1,6 @@
 # Modified K-Means (farthest-pair initialization, K = 2): quick reference
 
-Machine Learning · Builds on Module 01 · Theory only · **A proposed modification, not an established algorithm.**
+Module 02 · Machine Learning · Builds on Module 01 · Theory only · **A proposed modification, not an established algorithm.**
 Full page: [Modified K-Means on the MLVerse website](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/)
 (source: [`docs/machine-learning/modified-k-means-clustering.md`](../../docs/machine-learning/modified-k-means-clustering.md)).
 Video lesson: [Modified K-Means Clustering on YouTube](https://youtu.be/YpzPiyNy3OA).

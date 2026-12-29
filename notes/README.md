@@ -10,7 +10,7 @@ working notes that support the lessons.
 | Note | Section | Full lesson | Video |
 | ---- | ------- | ----------- | ----- |
 | [K-Means Clustering: quick reference](machine-learning/k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) | [YouTube](https://youtu.be/0EebDZBKfHk) |
-| [Modified K-Means (farthest pair): quick reference](machine-learning/modified-k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | Coming soon |
+| [Modified K-Means (farthest pair): quick reference](machine-learning/modified-k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | [YouTube](https://youtu.be/YpzPiyNy3OA) |
 
 ## Notes here vs. the website
 

@@ -14,8 +14,8 @@ one place.
 </div>
 
 !!! note "Content is added progressively"
-    Module 01 is live. The remaining modules are placeholders: their topics will
-    be announced and linked here as each one is published.
+    Modules 01 to 03 are live. The remaining modules are placeholders: their
+    topics will be announced and linked here as each one is published.
 
 ## Modules
 
@@ -34,9 +34,9 @@ one place.
 
     Topic: [Modified K-Means: Farthest-Pair Initialization (K = 2)](machine-learning/modified-k-means-clustering.md) · Video: [Watch](https://youtu.be/YpzPiyNy3OA) · Notes: [Read](machine-learning/modified-k-means-clustering.md) · Code: –
 
-1.  **Learning Module 03** <span class="mv-stamp">Coming soon</span>
+1.  **Learning Module 03** <span class="mv-stamp mv-stamp--live">Live</span>
 
-    Topic: To be announced · Video: – · Notes: – · Code: –
+    Topic: [DBSCAN: Density-Based Clustering](machine-learning/dbscan.md) · Video: [Watch](https://youtu.be/PfaDDR_A0Ac) · Notes: [Read](machine-learning/dbscan.md) · Code: –
 
 1.  **Learning Module 04** <span class="mv-stamp">Coming soon</span>
 

@@ -30,7 +30,7 @@ Core machine learning concepts, explanations, and practical implementations.
     points. Algorithm, a five-point example worked by hand, limitations and an
     evaluation plan.
 
-    **Builds on Module 01** · [Notes](modified-k-means-clustering.md) · [Video](https://youtu.be/YpzPiyNy3OA)
+    **Module 02** · [Notes](modified-k-means-clustering.md) · [Video](https://youtu.be/YpzPiyNy3OA)
 
 </div>
 

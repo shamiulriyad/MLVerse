@@ -12,6 +12,7 @@ working notes that support the lessons.
 | [K-Means Clustering: quick reference](machine-learning/k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) | [YouTube](https://youtu.be/0EebDZBKfHk) |
 | [Modified K-Means (farthest pair): quick reference](machine-learning/modified-k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | [YouTube](https://youtu.be/YpzPiyNy3OA) |
 | [DBSCAN: quick reference](machine-learning/dbscan.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | [YouTube](https://youtu.be/PfaDDR_A0Ac) |
+| [HDBSCAN: quick reference](machine-learning/hdbscan.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | – |
 
 ## Notes here vs. the website
 

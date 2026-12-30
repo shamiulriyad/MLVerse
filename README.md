@@ -11,7 +11,7 @@
 
 [![Website](https://img.shields.io/badge/Website-live-2F5BD3?style=for-the-badge&logo=materialformkdocs&logoColor=white)](https://shamiulriyad.github.io/MLVerse/)
 [![YouTube](https://img.shields.io/badge/YouTube-@shamiulriyaddev-D9622B?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shamiulriyaddev)
-[![Lessons](https://img.shields.io/badge/Lessons-2_live-2E6B45?style=for-the-badge)](#lessons)
+[![Lessons](https://img.shields.io/badge/Lessons-4_live-2E6B45?style=for-the-badge)](#lessons)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1C1C1E?style=for-the-badge)](LICENSE)
 
 [![Deploy documentation](https://img.shields.io/github/actions/workflow/status/shamiulriyad/MLVerse/deploy.yml?branch=main&style=flat-square&label=deploy)](https://github.com/shamiulriyad/MLVerse/actions/workflows/deploy.yml)
@@ -60,7 +60,7 @@ watch it, read it at your own pace, and then try it yourself.
 
 > [!NOTE]
 > **Status: publishing lessons.** The website, repository structure and
-> deployment pipeline are in place. Three lessons are live, and more content is
+> deployment pipeline are in place. Four lessons are live, and more content is
 > added progressively.
 
 <a id="lessons"></a>
@@ -103,8 +103,6 @@ watch it, read it at your own pace, and then try it yourself.
       <a href="https://youtu.be/PfaDDR_A0Ac">
         <img src="docs/assets/images/video-dbscan.jpg" alt="Video lesson: DBSCAN, Density-Based Clustering" width="100%">
       </a>
-    </td>
-    <td width="50%" valign="top">
       <p><sub><b>MODULE 03</b> · MACHINE LEARNING · THEORY</sub></p>
       <h3>DBSCAN: Density-Based Clustering</h3>
       <p>Clustering by density: ε and MinPts, core, border and noise points,
@@ -113,6 +111,20 @@ watch it, read it at your own pace, and then try it yourself.
         ▶️ <a href="https://youtu.be/PfaDDR_A0Ac"><b>Watch</b></a> &nbsp;·&nbsp;
         📘 <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/"><b>Notes</b></a> &nbsp;·&nbsp;
         📝 <a href="notes/machine-learning/dbscan.md">Quick reference</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/">
+        <img src="docs/assets/images/video-hdbscan.jpg" alt="Lesson: HDBSCAN, Hierarchical Density-Based Clustering" width="100%">
+      </a>
+      <p><sub><b>MODULE 04</b> · MACHINE LEARNING · THEORY</sub></p>
+      <h3>HDBSCAN: Hierarchical Density-Based Clustering</h3>
+      <p>Clustering at every density level, without choosing ε: core distance,
+      mutual reachability, the condensed tree, stability, and a seven-point example by hand.</p>
+      <p>
+        🎬 Video soon &nbsp;·&nbsp;
+        📘 <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/"><b>Notes</b></a> &nbsp;·&nbsp;
+        📝 <a href="notes/machine-learning/hdbscan.md">Quick reference</a>
       </p>
     </td>
   </tr>
@@ -127,7 +139,7 @@ watch it, read it at your own pace, and then try it yourself.
 | **01** | [K-Means Clustering: Theory and Intuition](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) | [Watch](https://youtu.be/0EebDZBKfHk) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) | – | 🟢 Live |
 | **02** | [Modified K-Means: Farthest-Pair Initialization (K = 2)](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | [Watch](https://youtu.be/YpzPiyNy3OA) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | – | 🟢 Live |
 | **03** | [DBSCAN: Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | [Watch](https://youtu.be/PfaDDR_A0Ac) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | – | 🟢 Live |
-| 04 | To be announced | – | – | – | ⚪ Coming soon |
+| **04** | [HDBSCAN: Hierarchical Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | Soon | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | – | 🟢 Live |
 | 05 | To be announced | – | – | – | ⚪ Coming soon |
 | 06 | To be announced | – | – | – | ⚪ Coming soon |
 
@@ -140,7 +152,7 @@ The full roadmap lives on the website: [Learning Roadmap](https://shamiulriyad.g
 | [Getting Started](https://shamiulriyad.github.io/MLVerse/getting-started/) | How MLVerse is organised and how to use it | Available |
 | [Python](https://shamiulriyad.github.io/MLVerse/python/) | Programming tools, libraries and environment setup | Being prepared |
 | [Mathematical Foundations](https://shamiulriyad.github.io/MLVerse/foundations/) | The mathematical foundations of AI and ML | Being prepared |
-| [Machine Learning](https://shamiulriyad.github.io/MLVerse/machine-learning/) | Core ML concepts and algorithms | **3 lessons live** |
+| [Machine Learning](https://shamiulriyad.github.io/MLVerse/machine-learning/) | Core ML concepts and algorithms | **4 lessons live** |
 | [Deep Learning](https://shamiulriyad.github.io/MLVerse/deep-learning/) | Neural networks and modern deep learning | Being prepared |
 | [Practical Projects](https://shamiulriyad.github.io/MLVerse/projects/) | End-to-end, hands-on projects | Being prepared |
 
@@ -303,7 +315,8 @@ MLVerse/
 │   │   ├── index.md
 │   │   ├── k-means-clustering.md
 │   │   ├── modified-k-means-clustering.md
-│   │   └── dbscan.md
+│   │   ├── dbscan.md
+│   │   └── hdbscan.md
 │   ├── deep-learning/index.md
 │   ├── projects/index.md
 │   └── assets/

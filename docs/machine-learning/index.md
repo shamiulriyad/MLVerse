@@ -41,6 +41,16 @@ Core machine learning concepts, explanations, and practical implementations.
 
     **Module 03** · [Notes](dbscan.md) · [Video](https://youtu.be/PfaDDR_A0Ac)
 
+-   :material-file-tree-outline: __[HDBSCAN](hdbscan.md)__
+
+    ---
+
+    Clustering at every density level: core and mutual reachability distances,
+    the condensed tree, stability, derivations, and a seven-point example worked
+    by hand.
+
+    **Module 04** · [Notes](hdbscan.md)
+
 </div>
 
 More topics are added progressively. See the [Learning Roadmap](../roadmap.md)
@@ -59,6 +69,7 @@ Pages in this section bring together:
 - [K-Means Clustering: Theory and Intuition](k-means-clustering.md): clusters, centroids, the algorithm step by step, WCSS and a fully worked example.
 - [Modified K-Means: Farthest-Pair Initialization (K = 2)](modified-k-means-clustering.md): a proposed initialization that starts from the two farthest points, with a worked example, its limitations and an evaluation plan.
 - [DBSCAN: Density-Based Clustering](dbscan.md): density, core, border and noise points, a fully worked example, choosing ε and MinPts, and practical limitations.
+- [HDBSCAN: Hierarchical Density-Based Clustering](hdbscan.md): clusters of different densities, why the method works, a fully worked example, the parameters, and practical limitations.
 
 ## Keep learning
 

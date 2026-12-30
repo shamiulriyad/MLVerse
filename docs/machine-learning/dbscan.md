@@ -418,8 +418,8 @@ they are needed avoids that.
 
 - **Different densities.** One ε applies to the whole dataset. If one cluster is
   tight and another is loose, a small ε turns the loose one into noise, and a
-  large ε can merge tight clusters that are close together. OPTICS and HDBSCAN
-  were designed for this problem.
+  large ε can merge tight clusters that are close together. OPTICS and
+  [HDBSCAN](hdbscan.md) were designed for this problem.
 - **Sensitive to ε.** As the table above shows, a modest change can split or
   merge clusters.
 - **Many dimensions.** Distances become more alike as the number of features

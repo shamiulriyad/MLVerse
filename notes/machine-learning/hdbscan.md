@@ -3,6 +3,7 @@
 Module 04 · Machine Learning · Theory only
 Full page: [HDBSCAN on the MLVerse website](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/)
 (source: [`docs/machine-learning/hdbscan.md`](../../docs/machine-learning/hdbscan.md)).
+Video lesson: [HDBSCAN on YouTube](https://youtu.be/xUT--B7I064).
 Helpful first: [DBSCAN quick reference](dbscan.md).
 
 ## In one sentence

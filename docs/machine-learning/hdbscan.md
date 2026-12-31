@@ -12,6 +12,26 @@ of clusters. This page explains the idea, the mathematics and why it works, and
 solves a complete example by hand.
 </div>
 
+<div class="mv-player mv-player--video mv-lesson-video">
+  <a class="mv-player__screen" href="https://www.youtube.com/watch?v=xUT--B7I064" target="_blank" rel="noopener"
+     data-mv-video="xUT--B7I064" data-mv-title="HDBSCAN Clustering Explained: Theory, Derivations and a Full Example by Hand | MLVerse"
+     aria-label="Play the video lesson: HDBSCAN, Hierarchical Density-Based Clustering (YouTube)">
+    <img class="mv-player__thumb" src="../../assets/images/video-hdbscan.jpg" alt="" width="1280" height="720" decoding="async">
+    <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
+      <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M26 21.5 L44 32 L26 42.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </svg>
+  </a>
+  <div class="mv-player__bar mv-player__bar--video">
+    <span class="mv-player__kicker">Module 04 · Video lesson</span>
+    <span class="mv-player__title">HDBSCAN: Hierarchical Density-Based Clustering</span>
+    <a class="mv-player__channel" href="https://www.youtube.com/@shamiulriyaddev" target="_blank" rel="noopener">
+      MLVerse on YouTube
+      <span class="mv-player__handle">@shamiulriyaddev</span>
+    </a>
+  </div>
+</div>
+
 !!! info "Theory only"
     This page covers concepts, derivations and calculations. There is no code
     here; an implementation can build on these ideas later.
@@ -25,6 +45,13 @@ solves a complete example by hand.
     This page, plus a one-page
     [quick reference](https://github.com/shamiulriyad/MLVerse/blob/main/notes/machine-learning/hdbscan.md)
     in the repository.
+
+-   :material-play-circle-outline: __Video lesson__
+
+    ---
+
+    [Watch on YouTube](https://youtu.be/xUT--B7I064): the full lesson, 18 minutes,
+    with English subtitles.
 
 -   :material-school-outline: __Helpful first__
 

@@ -114,15 +114,15 @@ watch it, read it at your own pace, and then try it yourself.
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/">
-        <img src="docs/assets/images/video-hdbscan.jpg" alt="Lesson: HDBSCAN, Hierarchical Density-Based Clustering" width="100%">
+      <a href="https://youtu.be/xUT--B7I064">
+        <img src="docs/assets/images/video-hdbscan.jpg" alt="Video lesson: HDBSCAN, Hierarchical Density-Based Clustering" width="100%">
       </a>
       <p><sub><b>MODULE 04</b> · MACHINE LEARNING · THEORY</sub></p>
       <h3>HDBSCAN: Hierarchical Density-Based Clustering</h3>
       <p>Clustering at every density level, without choosing ε: core distance,
       mutual reachability, the condensed tree, stability, and a seven-point example by hand.</p>
       <p>
-        🎬 Video soon &nbsp;·&nbsp;
+        ▶️ <a href="https://youtu.be/xUT--B7I064"><b>Watch</b></a> &nbsp;·&nbsp;
         📘 <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/"><b>Notes</b></a> &nbsp;·&nbsp;
         📝 <a href="notes/machine-learning/hdbscan.md">Quick reference</a>
       </p>
@@ -139,7 +139,7 @@ watch it, read it at your own pace, and then try it yourself.
 | **01** | [K-Means Clustering: Theory and Intuition](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) | [Watch](https://youtu.be/0EebDZBKfHk) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/k-means-clustering/) | – | 🟢 Live |
 | **02** | [Modified K-Means: Farthest-Pair Initialization (K = 2)](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | [Watch](https://youtu.be/YpzPiyNy3OA) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | – | 🟢 Live |
 | **03** | [DBSCAN: Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | [Watch](https://youtu.be/PfaDDR_A0Ac) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | – | 🟢 Live |
-| **04** | [HDBSCAN: Hierarchical Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | Soon | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | – | 🟢 Live |
+| **04** | [HDBSCAN: Hierarchical Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | [Watch](https://youtu.be/xUT--B7I064) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | – | 🟢 Live |
 | 05 | To be announced | – | – | – | ⚪ Coming soon |
 | 06 | To be announced | – | – | – | ⚪ Coming soon |
 

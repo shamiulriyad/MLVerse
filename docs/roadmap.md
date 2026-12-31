@@ -14,7 +14,7 @@ one place.
 </div>
 
 !!! note "Content is added progressively"
-    Modules 01 to 04 are live. The remaining modules are placeholders: their
+    Modules 01 to 05 are live. The remaining modules are placeholders: their
     topics will be announced and linked here as each one is published.
 
 ## Modules
@@ -42,9 +42,9 @@ one place.
 
     Topic: [HDBSCAN: Hierarchical Density-Based Clustering](machine-learning/hdbscan.md) · Video: [Watch](https://youtu.be/xUT--B7I064) · Notes: [Read](machine-learning/hdbscan.md) · Code: –
 
-1.  **Learning Module 05** <span class="mv-stamp">Coming soon</span>
+1.  **Learning Module 05** <span class="mv-stamp mv-stamp--live">Live</span>
 
-    Topic: To be announced · Video: – · Notes: – · Code: –
+    Topic: [Ensemble Learning: Many Models, One Better Answer](machine-learning/ensemble-learning.md) · Video: Coming soon · Notes: [Read](machine-learning/ensemble-learning.md) · Code: –
 
 1.  **Learning Module 06** <span class="mv-stamp">Coming soon</span>
 

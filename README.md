@@ -11,7 +11,7 @@
 
 [![Website](https://img.shields.io/badge/Website-live-2F5BD3?style=for-the-badge&logo=materialformkdocs&logoColor=white)](https://shamiulriyad.github.io/MLVerse/)
 [![YouTube](https://img.shields.io/badge/YouTube-@shamiulriyaddev-D9622B?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shamiulriyaddev)
-[![Lessons](https://img.shields.io/badge/Lessons-4_live-2E6B45?style=for-the-badge)](#lessons)
+[![Lessons](https://img.shields.io/badge/Lessons-5_live-2E6B45?style=for-the-badge)](#lessons)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1C1C1E?style=for-the-badge)](LICENSE)
 
 [![Deploy documentation](https://img.shields.io/github/actions/workflow/status/shamiulriyad/MLVerse/deploy.yml?branch=main&style=flat-square&label=deploy)](https://github.com/shamiulriyad/MLVerse/actions/workflows/deploy.yml)
@@ -60,7 +60,7 @@ watch it, read it at your own pace, and then try it yourself.
 
 > [!NOTE]
 > **Status: publishing lessons.** The website, repository structure and
-> deployment pipeline are in place. Four lessons are live, and more content is
+> deployment pipeline are in place. Five lessons are live, and more content is
 > added progressively.
 
 <a id="lessons"></a>
@@ -128,6 +128,24 @@ watch it, read it at your own pace, and then try it yourself.
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/">
+        <img src="docs/assets/images/video-ensemble-learning.jpg" alt="Lesson: Ensemble Learning, seven methods with worked examples" width="100%">
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <p><sub><b>MODULE 05</b> · MACHINE LEARNING · THEORY</sub></p>
+      <h3>Ensemble Learning: Many Models, One Better Answer</h3>
+      <p>Bagging, random forest, boosting, AdaBoost, XGBoost, CatBoost and stacking:
+      the idea, the key formula and a small example by hand for each one.</p>
+      <p>
+        🎬 Video soon &nbsp;·&nbsp;
+        📘 <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/"><b>Notes</b></a> &nbsp;·&nbsp;
+        📝 <a href="notes/machine-learning/ensemble-learning.md">Quick reference</a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 <a id="roadmap"></a>
@@ -140,7 +158,7 @@ watch it, read it at your own pace, and then try it yourself.
 | **02** | [Modified K-Means: Farthest-Pair Initialization (K = 2)](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | [Watch](https://youtu.be/YpzPiyNy3OA) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | – | 🟢 Live |
 | **03** | [DBSCAN: Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | [Watch](https://youtu.be/PfaDDR_A0Ac) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | – | 🟢 Live |
 | **04** | [HDBSCAN: Hierarchical Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | [Watch](https://youtu.be/xUT--B7I064) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | – | 🟢 Live |
-| 05 | To be announced | – | – | – | ⚪ Coming soon |
+| **05** | [Ensemble Learning: Many Models, One Better Answer](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | Soon | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | – | 🟢 Live |
 | 06 | To be announced | – | – | – | ⚪ Coming soon |
 
 The full roadmap lives on the website: [Learning Roadmap](https://shamiulriyad.github.io/MLVerse/roadmap/).
@@ -152,7 +170,7 @@ The full roadmap lives on the website: [Learning Roadmap](https://shamiulriyad.g
 | [Getting Started](https://shamiulriyad.github.io/MLVerse/getting-started/) | How MLVerse is organised and how to use it | Available |
 | [Python](https://shamiulriyad.github.io/MLVerse/python/) | Programming tools, libraries and environment setup | Being prepared |
 | [Mathematical Foundations](https://shamiulriyad.github.io/MLVerse/foundations/) | The mathematical foundations of AI and ML | Being prepared |
-| [Machine Learning](https://shamiulriyad.github.io/MLVerse/machine-learning/) | Core ML concepts and algorithms | **4 lessons live** |
+| [Machine Learning](https://shamiulriyad.github.io/MLVerse/machine-learning/) | Core ML concepts and algorithms | **5 lessons live** |
 | [Deep Learning](https://shamiulriyad.github.io/MLVerse/deep-learning/) | Neural networks and modern deep learning | Being prepared |
 | [Practical Projects](https://shamiulriyad.github.io/MLVerse/projects/) | End-to-end, hands-on projects | Being prepared |
 
@@ -316,7 +334,8 @@ MLVerse/
 │   │   ├── k-means-clustering.md
 │   │   ├── modified-k-means-clustering.md
 │   │   ├── dbscan.md
-│   │   └── hdbscan.md
+│   │   ├── hdbscan.md
+│   │   └── ensemble-learning.md
 │   ├── deep-learning/index.md
 │   ├── projects/index.md
 │   └── assets/

@@ -51,6 +51,16 @@ Core machine learning concepts, explanations, and practical implementations.
 
     **Module 04** · [Notes](hdbscan.md) · [Video](https://youtu.be/xUT--B7I064)
 
+-   :material-account-group-outline: __[Ensemble Learning](ensemble-learning.md)__
+
+    ---
+
+    Many models, one better answer: bagging, random forest, boosting, AdaBoost,
+    XGBoost, CatBoost and stacking, each with its theory and an example worked
+    by hand.
+
+    **Module 05** · [Notes](ensemble-learning.md)
+
 </div>
 
 More topics are added progressively. See the [Learning Roadmap](../roadmap.md)
@@ -70,6 +80,7 @@ Pages in this section bring together:
 - [Modified K-Means: Farthest-Pair Initialization (K = 2)](modified-k-means-clustering.md): a proposed initialization that starts from the two farthest points, with a worked example, its limitations and an evaluation plan.
 - [DBSCAN: Density-Based Clustering](dbscan.md): density, core, border and noise points, a fully worked example, choosing ε and MinPts, and practical limitations.
 - [HDBSCAN: Hierarchical Density-Based Clustering](hdbscan.md): clusters of different densities, why the method works, a fully worked example, the parameters, and practical limitations.
+- [Ensemble Learning: Many Models, One Better Answer](ensemble-learning.md): why a group of models beats its members, seven methods with worked examples, and how to choose one.
 
 ## Keep learning
 

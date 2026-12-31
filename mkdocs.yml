@@ -77,6 +77,7 @@ nav:
           - Modified K-Means (Farthest Pair): machine-learning/modified-k-means-clustering.md
           - DBSCAN: machine-learning/dbscan.md
           - HDBSCAN: machine-learning/hdbscan.md
+          - Ensemble Learning: machine-learning/ensemble-learning.md
       - Deep Learning: deep-learning/index.md
       - Practical Projects: projects/index.md
   - Resources: resources.md

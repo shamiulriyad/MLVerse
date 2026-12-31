@@ -49,7 +49,7 @@ Core machine learning concepts, explanations, and practical implementations.
     the condensed tree, stability, derivations, and a seven-point example worked
     by hand.
 
-    **Module 04** · [Notes](hdbscan.md)
+    **Module 04** · [Notes](hdbscan.md) · [Video](https://youtu.be/xUT--B7I064)
 
 </div>
 

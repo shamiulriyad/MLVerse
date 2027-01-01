@@ -59,7 +59,7 @@ Core machine learning concepts, explanations, and practical implementations.
     XGBoost, CatBoost and stacking, each with its theory and an example worked
     by hand.
 
-    **Module 05** · [Notes](ensemble-learning.md)
+    **Module 05** · [Notes](ensemble-learning.md) · [Video](https://youtu.be/wYjyRlrMVC4)
 
 </div>
 

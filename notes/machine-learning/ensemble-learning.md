@@ -3,6 +3,7 @@
 Module 05 · Machine Learning · Theory only
 Full page: [Ensemble Learning on the MLVerse website](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/)
 (source: [`docs/machine-learning/ensemble-learning.md`](../../docs/machine-learning/ensemble-learning.md)).
+Video lesson: [Ensemble Learning on YouTube](https://youtu.be/wYjyRlrMVC4).
 
 ## In one sentence
 

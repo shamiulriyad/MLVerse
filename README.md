@@ -130,8 +130,8 @@ watch it, read it at your own pace, and then try it yourself.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/">
-        <img src="docs/assets/images/video-ensemble-learning.jpg" alt="Lesson: Ensemble Learning, seven methods with worked examples" width="100%">
+      <a href="https://youtu.be/wYjyRlrMVC4">
+        <img src="docs/assets/images/video-ensemble-learning.jpg" alt="Video lesson: Ensemble Learning, seven methods with worked examples" width="100%">
       </a>
     </td>
     <td width="50%" valign="top">
@@ -140,7 +140,7 @@ watch it, read it at your own pace, and then try it yourself.
       <p>Bagging, random forest, boosting, AdaBoost, XGBoost, CatBoost and stacking:
       the idea, the key formula and a small example by hand for each one.</p>
       <p>
-        🎬 Video soon &nbsp;·&nbsp;
+        ▶️ <a href="https://youtu.be/wYjyRlrMVC4"><b>Watch</b></a> &nbsp;·&nbsp;
         📘 <a href="https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/"><b>Notes</b></a> &nbsp;·&nbsp;
         📝 <a href="notes/machine-learning/ensemble-learning.md">Quick reference</a>
       </p>
@@ -158,7 +158,7 @@ watch it, read it at your own pace, and then try it yourself.
 | **02** | [Modified K-Means: Farthest-Pair Initialization (K = 2)](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | [Watch](https://youtu.be/YpzPiyNy3OA) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | – | 🟢 Live |
 | **03** | [DBSCAN: Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | [Watch](https://youtu.be/PfaDDR_A0Ac) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | – | 🟢 Live |
 | **04** | [HDBSCAN: Hierarchical Density-Based Clustering](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | [Watch](https://youtu.be/xUT--B7I064) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | – | 🟢 Live |
-| **05** | [Ensemble Learning: Many Models, One Better Answer](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | Soon | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | – | 🟢 Live |
+| **05** | [Ensemble Learning: Many Models, One Better Answer](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | [Watch](https://youtu.be/wYjyRlrMVC4) | [Read](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | – | 🟢 Live |
 | 06 | To be announced | – | – | – | ⚪ Coming soon |
 
 The full roadmap lives on the website: [Learning Roadmap](https://shamiulriyad.github.io/MLVerse/roadmap/).

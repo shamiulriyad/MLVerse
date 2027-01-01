@@ -12,6 +12,26 @@ random forest, boosting, AdaBoost, XGBoost, CatBoost and stacking**. Each one ha
 its idea, its key formula and a small example worked by hand.
 </div>
 
+<div class="mv-player mv-player--video mv-lesson-video">
+  <a class="mv-player__screen" href="https://www.youtube.com/watch?v=wYjyRlrMVC4" target="_blank" rel="noopener"
+     data-mv-video="wYjyRlrMVC4" data-mv-title="Ensemble Learning Explained: Bagging, Random Forest, AdaBoost, XGBoost, CatBoost, Stacking | MLVerse"
+     aria-label="Play the video lesson: Ensemble Learning, Many Models, One Better Answer (YouTube)">
+    <img class="mv-player__thumb" src="../../assets/images/video-ensemble-learning.jpg" alt="" width="1280" height="720" decoding="async">
+    <svg class="mv-player__play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
+      <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M26 21.5 L44 32 L26 42.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </svg>
+  </a>
+  <div class="mv-player__bar mv-player__bar--video">
+    <span class="mv-player__kicker">Module 05 · Video lesson</span>
+    <span class="mv-player__title">Ensemble Learning: Many Models, One Better Answer</span>
+    <a class="mv-player__channel" href="https://www.youtube.com/@shamiulriyaddev" target="_blank" rel="noopener">
+      MLVerse on YouTube
+      <span class="mv-player__handle">@shamiulriyaddev</span>
+    </a>
+  </div>
+</div>
+
 !!! info "Theory only"
     This page covers concepts, formulas and calculations. There is no code here;
     an implementation can build on these ideas later.
@@ -30,9 +50,8 @@ its idea, its key formula and a small example worked by hand.
 
     ---
 
-    Coming soon on the
-    [YouTube channel](https://www.youtube.com/@shamiulriyaddev), with a short
-    video for each of the seven methods.
+    [Watch on YouTube](https://youtu.be/wYjyRlrMVC4): the full lesson, 20 minutes,
+    with English subtitles.
 
 -   :material-school-outline: __Helpful first__
 

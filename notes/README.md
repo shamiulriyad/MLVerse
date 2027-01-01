@@ -13,7 +13,7 @@ working notes that support the lessons.
 | [Modified K-Means (farthest pair): quick reference](machine-learning/modified-k-means-clustering.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/modified-k-means-clustering/) | [YouTube](https://youtu.be/YpzPiyNy3OA) |
 | [DBSCAN: quick reference](machine-learning/dbscan.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/dbscan/) | [YouTube](https://youtu.be/PfaDDR_A0Ac) |
 | [HDBSCAN: quick reference](machine-learning/hdbscan.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/hdbscan/) | [YouTube](https://youtu.be/xUT--B7I064) |
-| [Ensemble Learning: quick reference](machine-learning/ensemble-learning.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | – |
+| [Ensemble Learning: quick reference](machine-learning/ensemble-learning.md) | Machine Learning | [Website page](https://shamiulriyad.github.io/MLVerse/machine-learning/ensemble-learning/) | [YouTube](https://youtu.be/wYjyRlrMVC4) |
 
 ## Notes here vs. the website
 

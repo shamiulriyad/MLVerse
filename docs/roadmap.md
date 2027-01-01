@@ -44,7 +44,7 @@ one place.
 
 1.  **Learning Module 05** <span class="mv-stamp mv-stamp--live">Live</span>
 
-    Topic: [Ensemble Learning: Many Models, One Better Answer](machine-learning/ensemble-learning.md) · Video: Coming soon · Notes: [Read](machine-learning/ensemble-learning.md) · Code: –
+    Topic: [Ensemble Learning: Many Models, One Better Answer](machine-learning/ensemble-learning.md) · Video: [Watch](https://youtu.be/wYjyRlrMVC4) · Notes: [Read](machine-learning/ensemble-learning.md) · Code: –
 
 1.  **Learning Module 06** <span class="mv-stamp">Coming soon</span>
 
